@@ -1,0 +1,3038 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Tour Booking 1.1.0\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: tour-booking\n"
+
+#: includes/class-emails.php templates/confirmation.php
+msgid "Your booking is confirmed"
+msgstr "Booking của bạn đã được xác nhận"
+
+#: templates/confirmation.php
+msgid "We have reserved your seats. A confirmation email is on its way."
+msgstr "Chúng tôi đã giữ chỗ cho bạn. Email xác nhận đang được gửi đến bạn."
+
+#: templates/confirmation.php
+msgid "We are checking your booking"
+msgstr "Chúng tôi đang kiểm tra booking của bạn"
+
+#: templates/confirmation.php
+msgid ""
+"Your payment arrived after the seat hold expired. Our team will contact you "
+"shortly to confirm your seats or arrange an alternative."
+msgstr ""
+"Thanh toán của bạn đến sau khi thời gian giữ chỗ đã hết. Nhân viên sẽ sớm "
+"liên hệ để xác nhận chỗ hoặc sắp xếp phương án khác."
+
+#: templates/confirmation.php
+msgid "This booking is no longer active"
+msgstr "Booking này không còn hiệu lực"
+
+#: templates/confirmation.php
+msgid "Please contact us if you need help."
+msgstr "Vui lòng liên hệ với chúng tôi nếu bạn cần hỗ trợ."
+
+#: includes/admin/views/booking-detail.php includes/class-emails.php
+#: templates/confirmation.php
+msgid "Request received"
+msgstr "Đã nhận yêu cầu"
+
+#: templates/confirmation.php
+msgid "We will send you a quote shortly."
+msgstr "Chúng tôi sẽ sớm gửi báo giá cho bạn."
+
+#: includes/admin/views/booking-detail.php includes/functions.php
+#: templates/confirmation.php
+msgid "Awaiting payment"
+msgstr "Chờ thanh toán"
+
+#: templates/confirmation.php
+msgid ""
+"Your seats are held. We will confirm the booking as soon as payment is "
+"received."
+msgstr ""
+"Chỗ của bạn đang được giữ. Chúng tôi sẽ xác nhận booking ngay khi nhận được "
+"thanh toán."
+
+#: includes/admin/class-admin.php includes/integrations/class-woocommerce.php
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Booking code"
+msgstr "Mã booking"
+
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Stay"
+msgstr "Lưu trú"
+
+#: includes/admin/views/booking-detail.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Departure"
+msgstr "Ngày khởi hành"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/admin/views/rooms-box.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-layout.php
+msgid "Rooms"
+msgstr "Phòng"
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php templates/parts/booking-widget.php
+#: templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-search-form.php templates/parts/search-form.php
+msgid "Guests"
+msgstr "Số khách"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Pickup"
+msgstr "Điểm đón"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/admin/views/departures-page.php includes/class-frontend.php
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Total"
+msgstr "Tổng tiền"
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Paid"
+msgstr "Đã thanh toán"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Balance due"
+msgstr "Còn phải trả"
+
+#: includes/class-hotel-meta.php templates/confirmation.php
+#: templates/emails/booking.php templates/parts/hotel-layout.php
+msgid "Check-in information"
+msgstr "Thông tin nhận phòng"
+
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Meeting information"
+msgstr "Thông tin tập trung"
+
+#: templates/confirmation.php
+msgid "Add passenger details"
+msgstr "Bổ sung thông tin hành khách"
+
+#: templates/confirmation.php
+msgid "View booking"
+msgstr "Xem booking"
+
+#: templates/archive-hotel.php
+msgid "Choose your dates – we will show hotels with rooms available."
+msgstr "Chọn ngày – chúng tôi sẽ hiển thị các khách sạn còn phòng."
+
+#: templates/manage-booking.php
+msgid ""
+"We could not find this booking. Please use the link in your confirmation "
+"email."
+msgstr ""
+"Không tìm thấy booking này. Vui lòng dùng đường dẫn trong email xác nhận."
+
+#: templates/manage-booking.php
+msgid "Open the link in your booking email to view your booking."
+msgstr "Mở đường dẫn trong email booking để xem booking của bạn."
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+#: templates/manage-booking.php
+msgid "Passenger details"
+msgstr "Thông tin hành khách"
+
+#: templates/manage-booking.php
+msgid ""
+"Please enter the details of every traveller as shown on their ID. This is "
+"required for insurance and check-in."
+msgstr ""
+"Vui lòng nhập thông tin từng hành khách đúng như trên giấy tờ tùy thân. "
+"Thông tin này cần cho bảo hiểm và làm thủ tục."
+
+#: templates/manage-booking.php
+msgid "Optional: add traveller details now to speed up check-in."
+msgstr ""
+"Không bắt buộc: bổ sung thông tin hành khách ngay để làm thủ tục nhanh hơn."
+
+#: templates/manage-booking.php
+msgid "Traveller %1$d · %2$s"
+msgstr "Hành khách %1$d · %2$s"
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Full name"
+msgstr "Họ và tên"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/manage-booking.php
+msgid "Gender"
+msgstr "Giới tính"
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+msgid "Male"
+msgstr "Nam"
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+msgid "Female"
+msgstr "Nữ"
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+msgid "Other"
+msgstr "Khác"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/manage-booking.php
+msgid "Date of birth"
+msgstr "Ngày sinh"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/manage-booking.php
+msgid "ID / passport no."
+msgstr "Số CCCD / hộ chiếu"
+
+#: templates/manage-booking.php
+msgid "Save passenger details"
+msgstr "Lưu thông tin hành khách"
+
+#: templates/archive-tour.php
+msgid "Pick a destination and date – we will show tours with seats available."
+msgstr "Chọn điểm đến và ngày đi – chúng tôi sẽ hiển thị các tour còn chỗ."
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php includes/admin/views/rooms-box.php
+#: templates/emails/booking.php
+msgid "Status"
+msgstr "Trạng thái"
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php templates/emails/booking.php
+msgid "Customer"
+msgstr "Khách hàng"
+
+#: includes/admin/class-admin.php templates/emails/booking.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Notes"
+msgstr "Ghi chú"
+
+#: templates/emails/booking.php
+msgid "Open booking"
+msgstr "Mở booking"
+
+#: includes/integrations/class-woocommerce.php templates/emails/booking.php
+msgid "View your booking"
+msgstr "Xem booking của bạn"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/emails/booking.php templates/parts/hotel-layout.php
+#: templates/parts/tour-layout.php
+msgid "Cancellation policy"
+msgstr "Chính sách hủy"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: includes/integrations/class-acf.php templates/parts/hotel-layout.php
+#: templates/parts/tour-layout.php
+msgid "Highlights"
+msgstr "Điểm nổi bật"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: templates/parts/hotel-layout.php templates/parts/tour-layout.php
+msgid "Overview"
+msgstr "Giới thiệu"
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Hotel amenities"
+msgstr "Tiện ích khách sạn"
+
+#: includes/integrations/class-acf.php templates/parts/hotel-layout.php
+msgid "Map"
+msgstr "Bản đồ"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/hotel-layout.php templates/parts/tour-layout.php
+msgid "FAQ"
+msgstr "Câu hỏi thường gặp"
+
+#: templates/parts/hotel-layout.php
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] "%d sao"
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Address"
+msgstr "Địa chỉ"
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Check-in from"
+msgstr "Nhận phòng từ"
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Check-out until"
+msgstr "Trả phòng trước"
+
+#: templates/parts/gallery.php
+msgid "View %d photo"
+msgid_plural "View all %d photos"
+msgstr[0] "Xem tất cả %d ảnh"
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Book a room"
+msgstr "Đặt phòng"
+
+#: includes/admin/views/departures-box.php templates/parts/booking-widget.php
+#: templates/parts/hotel-booking-widget.php
+msgid "Close"
+msgstr "Đóng"
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php includes/admin/views/rates-box.php
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-card.php templates/parts/hotel-rooms.php
+#: templates/parts/tour-card.php
+msgid "From"
+msgstr "Từ"
+
+#: templates/parts/hotel-booking-widget.php templates/parts/hotel-card.php
+#: templates/parts/hotel-rooms.php
+msgid "/ night"
+msgstr "/ đêm"
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Dates"
+msgstr "Ngày ở"
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-search-form.php
+msgid "Check-in"
+msgstr "Nhận phòng"
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-search-form.php
+msgid "Check-out"
+msgstr "Trả phòng"
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+msgid "Adults"
+msgstr "Người lớn"
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+msgid "Children"
+msgstr "Trẻ em"
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Choose your dates to see available rooms."
+msgstr "Chọn ngày để xem phòng trống."
+
+#: includes/class-tour-meta.php templates/parts/booking-widget.php
+#: templates/parts/hotel-booking-widget.php
+msgid "Payment"
+msgstr "Thanh toán"
+
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+msgid "Pay in full"
+msgstr "Thanh toán toàn bộ"
+
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+msgid "Pay a deposit now"
+msgstr "Đặt cọc trước"
+
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+msgid "Contact details"
+msgstr "Thông tin liên hệ"
+
+#: includes/class-frontend.php templates/parts/hotel-booking-widget.php
+msgid "Book rooms"
+msgstr "Đặt phòng"
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Rooms are held for you while you complete payment."
+msgstr "Phòng được giữ cho bạn trong lúc hoàn tất thanh toán."
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Choose dates"
+msgstr "Chọn ngày"
+
+#: templates/parts/tour-card.php
+msgid "From %s"
+msgstr "Khởi hành từ %s"
+
+#: templates/parts/tour-card.php
+msgid "Next: %s"
+msgstr "Gần nhất: %s"
+
+#: includes/admin/class-admin.php templates/parts/departures-table.php
+#: templates/parts/tour-card.php
+msgid "%d seat left"
+msgid_plural "%d seats left"
+msgstr[0] "Còn %d chỗ"
+
+#: templates/parts/tour-card.php
+msgid "Private tour – any date"
+msgstr "Tour riêng – chọn ngày tùy ý"
+
+#: templates/parts/booking-widget.php templates/parts/pickups.php
+#: templates/parts/tour-card.php
+msgid "/ guest"
+msgstr "/ khách"
+
+#: includes/class-post-types.php templates/parts/tour-card.php
+msgid "View tour"
+msgstr "Xem tour"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Phone"
+msgstr "Điện thoại"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-post-types.php includes/integrations/class-bricks.php
+#: templates/parts/hotel-search-form.php templates/parts/search-form.php
+msgid "Destination"
+msgstr "Điểm đến"
+
+#: templates/parts/hotel-search-form.php templates/parts/search-form.php
+msgid "All destinations"
+msgstr "Tất cả điểm đến"
+
+#: templates/parts/booking-widget.php templates/parts/search-form.php
+msgid "Departure date"
+msgstr "Ngày đi"
+
+#: templates/parts/search-form.php
+msgid "Find tours"
+msgstr "Tìm tour"
+
+#: templates/parts/hotel-search-form.php
+msgid "Find hotels"
+msgstr "Tìm khách sạn"
+
+#: includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/tour-layout.php
+msgid "Itinerary"
+msgstr "Lịch trình"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/tour-layout.php
+msgid "Included & surcharges"
+msgstr "Dịch vụ bao gồm & phụ thu"
+
+#: includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/tour-layout.php
+msgid "Pickup points"
+msgstr "Điểm đón"
+
+#: templates/parts/itinerary.php
+msgid "Expand all"
+msgstr "Mở tất cả"
+
+#: templates/parts/itinerary.php
+msgid "Collapse all"
+msgstr "Thu gọn tất cả"
+
+#: includes/integrations/class-bricks.php templates/parts/facts.php
+#: templates/parts/filters.php
+msgid "Duration"
+msgstr "Thời lượng"
+
+#: templates/parts/facts.php templates/parts/filters.php
+msgid "Departs from"
+msgstr "Khởi hành từ"
+
+#: includes/class-post-types.php includes/integrations/class-bricks.php
+#: templates/parts/facts.php templates/parts/filters.php
+msgid "Tour type"
+msgstr "Loại tour"
+
+#: includes/class-tour-meta.php includes/integrations/class-bricks.php
+#: templates/parts/facts.php
+msgid "Tour code"
+msgstr "Mã tour"
+
+#: templates/parts/tour-grid.php
+msgid "Tours pagination"
+msgstr "Phân trang tour"
+
+#: templates/parts/tour-grid.php
+msgid "No tours match your search."
+msgstr "Không có tour phù hợp."
+
+#: templates/parts/tour-grid.php
+msgid "Try another date, fewer guests or a different destination."
+msgstr "Hãy thử ngày khác, ít khách hơn hoặc điểm đến khác."
+
+#: templates/parts/filters.php
+msgid "Any length"
+msgstr "Mọi thời lượng"
+
+#: templates/parts/filters.php
+msgid "1 day"
+msgstr "1 ngày"
+
+#: templates/parts/filters.php
+msgid "2–3 days"
+msgstr "2–3 ngày"
+
+#: templates/parts/filters.php
+msgid "4–6 days"
+msgstr "4–6 ngày"
+
+#: templates/parts/filters.php
+msgid "7+ days"
+msgstr "Từ 7 ngày"
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Recommended"
+msgstr "Đề xuất"
+
+#: includes/admin/class-admin.php templates/parts/filters.php
+msgid "Next departure"
+msgstr "Khởi hành sớm nhất"
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Price: low to high"
+msgstr "Giá: thấp đến cao"
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Price: high to low"
+msgstr "Giá: cao đến thấp"
+
+#: templates/parts/filters.php
+msgid "Shortest first"
+msgstr "Ngắn ngày trước"
+
+#: templates/parts/filters.php
+msgid "%d tour"
+msgid_plural "%d tours"
+msgstr[0] "%d tour"
+
+#: templates/parts/filters.php
+msgid "departing around %s"
+msgstr "khởi hành quanh ngày %s"
+
+#: templates/parts/filters.php
+msgid "Filter tours"
+msgstr "Lọc tour"
+
+#: includes/admin/class-bookings-list-table.php templates/parts/filters.php
+msgid "All types"
+msgstr "Tất cả loại tour"
+
+#: templates/parts/filters.php
+msgid "Anywhere"
+msgstr "Mọi nơi"
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Sort by"
+msgstr "Sắp xếp"
+
+#: includes/admin/views/departures-box.php includes/admin/views/rates-box.php
+#: templates/parts/filters.php
+msgid "Apply"
+msgstr "Áp dụng"
+
+#: templates/parts/hotel-grid.php
+msgid "%d hotel"
+msgid_plural "%d hotels"
+msgstr[0] "%d khách sạn"
+
+#: templates/parts/hotel-grid.php
+msgid "Filter hotels"
+msgstr "Lọc khách sạn"
+
+#: includes/admin/class-admin.php templates/parts/hotel-grid.php
+msgid "Stars"
+msgstr "Hạng sao"
+
+#: templates/parts/hotel-grid.php
+msgid "Any"
+msgstr "Tất cả"
+
+#: templates/parts/hotel-grid.php
+msgid "No hotels match your search."
+msgstr "Không có khách sạn phù hợp."
+
+#: templates/parts/hotel-grid.php
+msgid "Try other dates, fewer guests or a different destination."
+msgstr "Hãy thử ngày khác, ít khách hơn hoặc điểm đến khác."
+
+#: includes/class-tour-meta.php templates/parts/includes.php
+msgid "Included"
+msgstr "Bao gồm"
+
+#: includes/class-tour-meta.php templates/parts/includes.php
+msgid "Not included"
+msgstr "Không bao gồm"
+
+#: templates/parts/includes.php
+msgid "Surcharges"
+msgstr "Phụ thu"
+
+#: templates/parts/hotel-card.php
+msgid "View rooms"
+msgstr "Xem phòng"
+
+#: templates/parts/booking-widget.php
+msgid "Fewer: %s"
+msgstr "Bớt: %s"
+
+#: templates/parts/booking-widget.php
+msgid "More: %s"
+msgstr "Thêm: %s"
+
+#: templates/parts/booking-widget.php
+msgid "Book this tour"
+msgstr "Đặt tour này"
+
+#: templates/parts/booking-widget.php
+msgid "Join a departure"
+msgstr "Ghép đoàn"
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php includes/class-bookings.php
+#: includes/integrations/class-woocommerce.php
+#: templates/parts/booking-widget.php
+msgid "Private tour"
+msgstr "Tour riêng"
+
+#: includes/class-frontend.php templates/parts/booking-widget.php
+msgid "Previous month"
+msgstr "Tháng trước"
+
+#: includes/class-frontend.php templates/parts/booking-widget.php
+msgid "Next month"
+msgstr "Tháng sau"
+
+#: templates/parts/booking-widget.php
+msgid "Pickup point"
+msgstr "Điểm đón"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/parts/booking-widget.php
+msgid "Add-ons"
+msgstr "Dịch vụ thêm"
+
+#: includes/class-tour-meta.php templates/parts/booking-widget.php
+msgid "Hotel rooms"
+msgstr "Phòng khách sạn"
+
+#: templates/parts/booking-widget.php
+msgid "optional"
+msgstr "không bắt buộc"
+
+#: templates/parts/booking-widget.php
+msgid "Choose a departure date to see available rooms."
+msgstr "Chọn ngày khởi hành để xem phòng trống."
+
+#: includes/class-frontend.php templates/parts/booking-widget.php
+msgid "Book now"
+msgstr "Đặt tour"
+
+#: templates/parts/booking-widget.php
+msgid "Seats are held for you while you complete payment."
+msgstr "Chỗ của bạn được giữ trong lúc hoàn tất thanh toán."
+
+#: templates/parts/booking-widget.php
+msgid ""
+"Choose your preferred date and group size. We will confirm availability and "
+"send a quote."
+msgstr ""
+"Chọn ngày mong muốn và số người. Chúng tôi sẽ kiểm tra lịch và gửi báo giá."
+
+#: templates/parts/booking-widget.php
+msgid "Preferred date"
+msgstr "Ngày mong muốn"
+
+#: templates/parts/booking-widget.php
+msgid "Send request"
+msgstr "Gửi yêu cầu"
+
+#: templates/parts/booking-widget.php
+msgid "Request a quote"
+msgstr "Yêu cầu báo giá"
+
+#: templates/parts/booking-widget.php
+msgid "Choose date"
+msgstr "Chọn ngày"
+
+#: templates/parts/departures-table.php
+msgid "No upcoming departures. Contact us for a private tour."
+msgstr "Chưa có lịch khởi hành sắp tới. Liên hệ chúng tôi để đặt tour riêng."
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php
+#: templates/parts/departures-table.php
+msgid "Date"
+msgstr "Ngày"
+
+#: templates/parts/departures-table.php
+msgid "Price / adult"
+msgstr "Giá / người lớn"
+
+#: includes/admin/class-admin.php includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php
+#: templates/parts/departures-table.php
+msgid "Seats"
+msgstr "Số chỗ"
+
+#: templates/parts/departures-table.php
+msgid "Action"
+msgstr "Thao tác"
+
+#: includes/class-frontend.php templates/parts/departures-table.php
+msgid "Full"
+msgstr "Hết chỗ"
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+#: includes/class-frontend.php templates/parts/departures-table.php
+msgid "Closed"
+msgstr "Đã đóng"
+
+#: templates/parts/departures-table.php
+msgid "Select"
+msgstr "Chọn"
+
+#: templates/parts/hotel-rooms.php
+msgid "%d adult"
+msgid_plural "%d adults"
+msgstr[0] "%d người lớn"
+
+#: templates/parts/hotel-rooms.php
+msgid "%d child"
+msgid_plural "%d children"
+msgstr[0] "%d trẻ em"
+
+#: templates/parts/hotel-rooms.php
+msgid "Select room"
+msgstr "Chọn phòng"
+
+#: includes/class-ajax.php includes/class-hotels.php
+#: includes/class-pricing.php
+msgid "At least one adult is required."
+msgstr "Cần có ít nhất một người lớn."
+
+#: includes/class-pricing.php
+msgid "This tour requires at least %d guests per booking."
+msgstr "Tour này yêu cầu tối thiểu %d khách mỗi booking."
+
+#: includes/class-pricing.php
+msgid "Maximum %d guests per booking."
+msgstr "Tối đa %d khách mỗi booking."
+
+#: includes/class-pricing.php
+msgid "Pickup: %s"
+msgstr "Điểm đón: %s"
+
+#: includes/class-pricing.php
+msgid "Invalid pickup point."
+msgstr "Điểm đón không hợp lệ."
+
+#: includes/class-pricing.php
+msgid "Please choose a pickup point."
+msgstr "Vui lòng chọn điểm đón."
+
+#: includes/class-hotels.php includes/class-pricing.php
+msgid "The selected rooms do not fit %d guests. Add a room or an extra bed."
+msgstr ""
+"Số phòng đã chọn không đủ cho %d khách. Hãy thêm phòng hoặc giường phụ."
+
+#: includes/class-pricing.php
+msgid "Please choose your hotel rooms."
+msgstr "Vui lòng chọn phòng khách sạn."
+
+#: includes/class-pricing.php
+msgid "This departure is no longer open for booking."
+msgstr "Chuyến này không còn nhận đặt."
+
+#: includes/class-pricing.php
+msgid "Only %d seat left on this departure."
+msgid_plural "Only %d seats left on this departure."
+msgstr[0] "Chuyến này chỉ còn %d chỗ."
+
+#: includes/class-hotels.php
+msgid "Room type not found."
+msgstr "Không tìm thấy hạng phòng."
+
+#: includes/class-hotels.php
+msgid "Room name is required."
+msgstr "Cần nhập tên hạng phòng."
+
+#: includes/class-hotels.php
+msgid "This room type has bookings. Set it to inactive instead of deleting."
+msgstr "Hạng phòng này đã có booking. Hãy chuyển sang ngừng bán thay vì xóa."
+
+#: includes/class-departures.php includes/class-hotels.php
+msgid "Please choose a valid date range."
+msgstr "Vui lòng chọn khoảng ngày hợp lệ."
+
+#: includes/class-departures.php includes/class-hotels.php
+msgid "The date range is too long (maximum 2 years)."
+msgstr "Khoảng ngày quá dài (tối đa 2 năm)."
+
+#: includes/class-ajax.php includes/class-hotels.php
+msgid "Please choose valid check-in and check-out dates."
+msgstr "Vui lòng chọn ngày nhận và trả phòng hợp lệ."
+
+#: includes/class-hotels.php
+msgid "Invalid room selection."
+msgstr "Lựa chọn phòng không hợp lệ."
+
+#: includes/class-hotels.php
+msgid "%s is sold out for these dates."
+msgstr "%s đã hết phòng trong những ngày này."
+
+#: includes/class-hotels.php
+msgid "Only %1$d × %2$s left for these dates."
+msgstr "Chỉ còn %1$d phòng %2$s trong những ngày này."
+
+#: includes/class-hotels.php
+msgid "%1$s · %2$s (%3$d night)"
+msgid_plural "%1$s · %2$s (%3$d nights)"
+msgstr[0] "%1$s · %2$s (%3$d đêm)"
+
+#: includes/class-hotels.php
+msgid "Extra bed – %1$s (%2$d night)"
+msgid_plural "Extra bed – %1$s (%2$d nights)"
+msgstr[0] "Giường phụ – %1$s (%2$d đêm)"
+
+#: includes/class-hotels.php
+msgid "Check-in date is in the past."
+msgstr "Ngày nhận phòng đã qua."
+
+#: includes/class-hotels.php
+msgid "Minimum stay is %d night."
+msgid_plural "Minimum stay is %d nights."
+msgstr[0] "Thời gian ở tối thiểu %d đêm."
+
+#: includes/class-hotels.php
+msgid "Maximum stay is %d night."
+msgid_plural "Maximum stay is %d nights."
+msgstr[0] "Thời gian ở tối đa %d đêm."
+
+#: includes/class-hotels.php
+msgid "Please choose at least one room."
+msgstr "Vui lòng chọn ít nhất một phòng."
+
+#: includes/admin/views/booking-detail.php includes/class-hotels.php
+msgid "%d extra bed"
+msgid_plural "%d extra beds"
+msgstr[0] "%d giường phụ"
+
+#: includes/class-ajax.php
+msgid "Tour not found."
+msgstr "Không tìm thấy tour."
+
+#: includes/class-ajax.php
+msgid "Spam detected."
+msgstr "Phát hiện spam."
+
+#: includes/class-ajax.php
+msgid "Please enter your full name."
+msgstr "Vui lòng nhập họ tên."
+
+#: includes/class-ajax.php
+msgid "Please enter a valid phone number."
+msgstr "Vui lòng nhập số điện thoại hợp lệ."
+
+#: includes/class-ajax.php
+msgid "Please enter a valid email address."
+msgstr "Vui lòng nhập email hợp lệ."
+
+#: includes/class-ajax.php
+msgid "Please choose a departure date."
+msgstr "Vui lòng chọn ngày khởi hành."
+
+#: includes/class-ajax.php
+msgid "Please choose a valid travel date."
+msgstr "Vui lòng chọn ngày đi hợp lệ."
+
+#: includes/class-ajax.php
+msgid ""
+"Thank you! Your request %s has been sent. We will contact you with a quote "
+"shortly."
+msgstr ""
+"Cảm ơn bạn! Yêu cầu %s đã được gửi. Chúng tôi sẽ sớm liên hệ và gửi báo giá."
+
+#: includes/admin/class-admin.php includes/class-ajax.php
+#: includes/class-bookings.php
+msgid "Booking not found."
+msgstr "Không tìm thấy booking."
+
+#: includes/class-ajax.php
+msgid "This booking can no longer be edited."
+msgstr "Booking này không thể chỉnh sửa nữa."
+
+#: includes/class-ajax.php
+msgid "Customer updated passenger details."
+msgstr "Khách hàng đã cập nhật thông tin hành khách."
+
+#: includes/class-ajax.php
+msgid "Passenger details saved. Thank you!"
+msgstr "Đã lưu thông tin hành khách. Cảm ơn bạn!"
+
+#: includes/admin/class-admin.php includes/class-ajax.php
+msgid "Permission denied."
+msgstr "Không có quyền thực hiện."
+
+#: includes/class-ajax.php
+msgid "%1$d departures created, %2$d skipped (already existed)."
+msgstr "Đã tạo %1$d lịch khởi hành, bỏ qua %2$d (đã tồn tại)."
+
+#: includes/class-ajax.php
+msgid "Done."
+msgstr "Hoàn tất."
+
+#: includes/class-ajax.php
+msgid "Hotel not found."
+msgstr "Không tìm thấy khách sạn."
+
+#: includes/class-ajax.php includes/class-bookings.php
+msgid "%1$s → %2$s (%3$d night)"
+msgid_plural "%1$s → %2$s (%3$d nights)"
+msgstr[0] "%1$s → %2$s (%3$d đêm)"
+
+#: includes/class-ajax.php
+msgid "%d night updated."
+msgid_plural "%d nights updated."
+msgstr[0] "Đã cập nhật %d đêm."
+
+#: includes/class-installer.php
+msgid "My booking"
+msgstr "Booking của tôi"
+
+#: includes/admin/class-admin.php includes/class-bookings.php
+#: includes/class-departures.php
+msgid "Departure not found."
+msgstr "Không tìm thấy lịch khởi hành."
+
+#: includes/class-bookings.php
+msgid "Could not save the booking. Please try again."
+msgstr "Không lưu được booking. Vui lòng thử lại."
+
+#: includes/class-bookings.php
+msgid "Could not save the request. Please try again."
+msgstr "Không lưu được yêu cầu. Vui lòng thử lại."
+
+#: includes/class-bookings.php
+msgid "System"
+msgstr "Hệ thống"
+
+#: includes/class-bookings.php
+msgid ""
+"Payment received after the hold expired and there is no longer enough space "
+"(seats or rooms). Staff action required."
+msgstr ""
+"Đã nhận thanh toán sau khi hết thời gian giữ chỗ và không còn đủ chỗ/phòng. "
+"Nhân viên cần xử lý."
+
+#: includes/class-bookings.php
+msgid "Departure not found for this tour."
+msgstr "Không tìm thấy lịch khởi hành của tour này."
+
+#: includes/class-bookings.php
+msgid "Not enough seats on the new departure."
+msgstr "Chuyến mới không đủ chỗ."
+
+#: includes/class-bookings.php
+msgid "Not enough hotel rooms for the new dates."
+msgstr "Không đủ phòng khách sạn cho ngày mới."
+
+#: includes/class-bookings.php
+msgid "Rescheduled from %1$s to %2$s"
+msgstr "Đổi lịch từ %1$s sang %2$s"
+
+#: includes/admin/class-bookings-list-table.php includes/class-bookings.php
+#: includes/class-post-types.php
+msgid "Hotel"
+msgstr "Khách sạn"
+
+#: includes/class-bookings.php
+msgid "Tour + hotel"
+msgstr "Tour + khách sạn"
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-page.php includes/class-bookings.php
+#: includes/class-post-types.php
+msgid "Tour"
+msgstr "Tour"
+
+#: includes/class-bookings.php
+msgid "Payment recorded: %s"
+msgstr "Ghi nhận thanh toán: %s"
+
+#: includes/class-bookings.php
+msgid "%s (requested)"
+msgstr "%s (yêu cầu)"
+
+#: includes/class-updater.php
+msgid "See the GitHub releases page."
+msgstr "Xem trang GitHub Releases."
+
+#: includes/class-updater.php
+msgid "Could not rename the plugin folder during the update."
+msgstr "Không đổi được tên thư mục plugin khi cập nhật."
+
+#: includes/class-updater.php
+msgid "Check for updates"
+msgstr "Kiểm tra cập nhật"
+
+#: includes/class-updater.php
+msgid ""
+"Tour Booking: a new version is available. Use the \"update now\" link below."
+msgstr ""
+"Tour Booking: đã có phiên bản mới. Dùng liên kết \"cập nhật ngay\" bên dưới."
+
+#: includes/class-updater.php
+msgid "Tour Booking is up to date."
+msgstr "Tour Booking đang là bản mới nhất."
+
+#: includes/class-updater.php
+msgid ""
+"Tour Booking: could not reach GitHub. Check the repository in Tour Booking →"
+" Settings → Updates (and TBK_GITHUB_TOKEN for private repositories)."
+msgstr ""
+"Tour Booking: không kết nối được GitHub. Kiểm tra repository trong Tour "
+"Booking → Cài đặt → Cập nhật (và TBK_GITHUB_TOKEN với repository riêng tư)."
+
+#: includes/class-cron.php
+msgid "Every 5 minutes (Tour Booking)"
+msgstr "Mỗi 5 phút (Tour Booking)"
+
+#: includes/class-hotel-meta.php
+msgid "Star rating"
+msgstr "Hạng sao"
+
+#: includes/class-hotel-meta.php includes/integrations/class-acf.php
+msgid "Map embed URL"
+msgstr "URL nhúng bản đồ"
+
+#: includes/class-hotel-meta.php includes/integrations/class-acf.php
+msgid "Google Maps \"embed\" URL."
+msgstr "URL \"nhúng bản đồ\" của Google Maps."
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Gallery"
+msgstr "Bộ ảnh"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "One per line."
+msgstr "Mỗi dòng một mục."
+
+#: includes/class-hotel-meta.php
+msgid "One per line, e.g. \"Pool\", \"Free Wi-Fi\"."
+msgstr "Mỗi dòng một mục, ví dụ \"Hồ bơi\", \"Wi-Fi miễn phí\"."
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Policies & FAQ"
+msgstr "Chính sách & FAQ"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Shown on the confirmation page and emails."
+msgstr "Hiển thị trên trang xác nhận và email."
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Add question"
+msgstr "Thêm câu hỏi"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Question"
+msgstr "Câu hỏi"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Answer"
+msgstr "Trả lời"
+
+#: includes/class-hotel-meta.php
+msgid "Stay & payment"
+msgstr "Lưu trú & thanh toán"
+
+#: includes/class-hotel-meta.php
+msgid "Minimum nights"
+msgstr "Số đêm tối thiểu"
+
+#: includes/class-hotel-meta.php
+msgid "Maximum nights"
+msgstr "Số đêm tối đa"
+
+#: includes/class-hotel-meta.php
+msgid "0 = no limit."
+msgstr "0 = không giới hạn."
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Deposit"
+msgstr "Đặt cọc"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "No deposit – full payment"
+msgstr "Không cọc – thanh toán toàn bộ"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Percentage of total"
+msgstr "Phần trăm tổng tiền"
+
+#: includes/class-hotel-meta.php
+msgid "Fixed amount per room"
+msgstr "Số tiền cố định mỗi phòng"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Deposit value"
+msgstr "Mức cọc"
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Deposit is required (hide \"pay in full\")"
+msgstr "Bắt buộc đặt cọc (ẩn \"thanh toán toàn bộ\")"
+
+#: includes/class-hotel-meta.php
+msgid "Hotel details"
+msgstr "Thông tin khách sạn"
+
+#: includes/admin/class-admin.php includes/admin/views/rates-box.php
+#: includes/class-hotel-meta.php
+msgid "Room types"
+msgstr "Hạng phòng"
+
+#: includes/class-hotel-meta.php
+msgid "Prices & availability by date"
+msgstr "Giá & phòng trống theo ngày"
+
+#: includes/class-hotel-meta.php
+msgid "Save the hotel as a draft first, then add room types."
+msgstr "Hãy lưu nháp khách sạn trước, sau đó thêm hạng phòng."
+
+#: includes/class-frontend.php
+msgid "Choose a date"
+msgstr "Chọn ngày"
+
+#: includes/class-frontend.php
+msgid "%d seats left"
+msgstr "Còn %d chỗ"
+
+#: includes/class-frontend.php
+msgid "1 seat left"
+msgstr "Còn 1 chỗ"
+
+#: includes/class-frontend.php
+msgid "No departures this month."
+msgstr "Tháng này không có lịch khởi hành."
+
+#: includes/admin/views/departures-box.php includes/admin/views/rates-box.php
+#: includes/admin/views/rooms-box.php includes/class-frontend.php
+msgid "Loading…"
+msgstr "Đang tải…"
+
+#: includes/class-frontend.php
+msgid "Something went wrong. Please try again."
+msgstr "Đã có lỗi xảy ra. Vui lòng thử lại."
+
+#: includes/class-frontend.php
+msgid "Pay now"
+msgstr "Trả ngay"
+
+#: includes/class-frontend.php
+msgid "Balance later"
+msgstr "Trả sau"
+
+#: includes/class-frontend.php
+msgid "Processing…"
+msgstr "Đang xử lý…"
+
+#: includes/admin/class-admin.php includes/class-frontend.php
+msgid "Saved"
+msgstr "Đã lưu"
+
+#: includes/class-frontend.php
+msgid "%d rooms left"
+msgstr "Còn %d phòng"
+
+#: includes/class-frontend.php
+msgid "1 room left"
+msgstr "Còn 1 phòng"
+
+#: includes/class-frontend.php
+msgid "for %d nights"
+msgstr "cho %d đêm"
+
+#: includes/class-frontend.php
+msgid "for 1 night"
+msgstr "cho 1 đêm"
+
+#: includes/class-frontend.php
+msgid "Sleeps %d"
+msgstr "Tối đa %d khách"
+
+#: includes/class-frontend.php
+msgid "Sold out"
+msgstr "Hết phòng"
+
+#: includes/class-frontend.php
+msgid "No rooms available for these dates."
+msgstr "Không còn phòng trống trong những ngày này."
+
+#: includes/class-frontend.php
+msgid "Extra bed"
+msgstr "Giường phụ"
+
+#: includes/class-frontend.php
+msgid "night"
+msgstr "đêm"
+
+#: includes/class-emails.php
+msgid "New confirmed booking %s"
+msgstr "Booking mới đã xác nhận %s"
+
+#: includes/class-emails.php
+msgid "New private tour request %s"
+msgstr "Yêu cầu tour riêng mới %s"
+
+#: includes/class-emails.php
+msgid "Action required: booking %s was paid but is no longer available"
+msgstr "Cần xử lý: booking %s đã thanh toán nhưng không còn chỗ/phòng"
+
+#: includes/class-emails.php
+msgid "Your booking is confirmed: %1$s (%2$s)"
+msgstr "Booking đã được xác nhận: %1$s (%2$s)"
+
+#: includes/class-emails.php
+msgid "Thank you! Your booking is confirmed. Please review the details below."
+msgstr ""
+"Cảm ơn bạn! Booking đã được xác nhận. Vui lòng xem thông tin chi tiết bên "
+"dưới."
+
+#: includes/class-emails.php
+msgid "Booking received – awaiting payment: %1$s (%2$s)"
+msgstr "Đã nhận booking – chờ thanh toán: %1$s (%2$s)"
+
+#: includes/class-emails.php
+msgid "We are holding your booking"
+msgstr "Chúng tôi đang giữ chỗ cho bạn"
+
+#: includes/class-emails.php
+msgid ""
+"Your booking has been received. Your seats or rooms are held while we wait "
+"for your payment. We will confirm as soon as payment arrives."
+msgstr ""
+"Chúng tôi đã nhận booking của bạn. Chỗ/phòng đang được giữ trong lúc chờ "
+"thanh toán. Booking sẽ được xác nhận ngay khi nhận được tiền."
+
+#: includes/class-emails.php
+msgid "We received your tour request: %1$s (%2$s)"
+msgstr "Đã nhận yêu cầu tour của bạn: %1$s (%2$s)"
+
+#: includes/class-emails.php
+msgid ""
+"Thank you for your request. Our team will check availability and send you a "
+"quote shortly."
+msgstr ""
+"Cảm ơn bạn đã gửi yêu cầu. Chúng tôi sẽ kiểm tra lịch và gửi báo giá trong "
+"thời gian sớm nhất."
+
+#: includes/class-emails.php
+msgid "Booking cancelled: %1$s (%2$s)"
+msgstr "Booking đã bị hủy: %1$s (%2$s)"
+
+#: includes/class-emails.php
+msgid "Your booking was cancelled"
+msgstr "Booking của bạn đã bị hủy"
+
+#: includes/class-emails.php
+msgid ""
+"Your booking has been cancelled. If you think this is a mistake, please "
+"contact us."
+msgstr ""
+"Booking của bạn đã bị hủy. Nếu có nhầm lẫn, vui lòng liên hệ với chúng tôi."
+
+#: includes/class-emails.php
+msgid "Your departure date has changed: %1$s (%2$s)"
+msgstr "Ngày khởi hành của bạn đã thay đổi: %1$s (%2$s)"
+
+#: includes/class-emails.php
+msgid "New departure date"
+msgstr "Ngày khởi hành mới"
+
+#: includes/class-emails.php
+msgid ""
+"Your booking has been moved to a new departure. The updated details are "
+"below."
+msgstr ""
+"Booking của bạn đã được chuyển sang chuyến khác. Thông tin cập nhật ở bên "
+"dưới."
+
+#: includes/class-emails.php
+msgid "Email \"%1$s\" sent to %2$s"
+msgstr "Đã gửi email \"%1$s\" tới %2$s"
+
+#: includes/functions.php
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d ngày"
+
+#: includes/functions.php
+msgid "%d night"
+msgid_plural "%d nights"
+msgstr[0] "%d đêm"
+
+#: includes/functions.php
+msgid "Seats held"
+msgstr "Đang giữ chỗ"
+
+#: includes/admin/views/departures-page.php includes/functions.php
+msgid "Confirmed"
+msgstr "Đã xác nhận"
+
+#: includes/functions.php
+msgid "Completed"
+msgstr "Hoàn thành"
+
+#: includes/functions.php
+msgid "Needs review"
+msgstr "Cần xử lý"
+
+#: includes/functions.php
+msgid "Private request"
+msgstr "Yêu cầu tour riêng"
+
+#: includes/functions.php
+msgid "Quoted"
+msgstr "Đã báo giá"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/admin/views/departures-page.php includes/functions.php
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+#: includes/functions.php
+msgid "Expired"
+msgstr "Hết hạn"
+
+#: includes/functions.php
+msgid "Adult"
+msgstr "Người lớn"
+
+#: includes/functions.php
+msgid "Child"
+msgstr "Trẻ em"
+
+#: includes/functions.php
+msgid "Infant"
+msgstr "Em bé"
+
+#: includes/class-post-types.php
+msgid "Tours"
+msgstr "Tour"
+
+#: includes/class-post-types.php
+msgid "Add tour"
+msgstr "Thêm tour"
+
+#: includes/class-post-types.php
+msgid "Add new tour"
+msgstr "Thêm tour mới"
+
+#: includes/class-post-types.php
+msgid "Edit tour"
+msgstr "Sửa tour"
+
+#: includes/class-post-types.php
+msgid "New tour"
+msgstr "Tour mới"
+
+#: includes/class-post-types.php
+msgid "Search tours"
+msgstr "Tìm tour"
+
+#: includes/class-post-types.php
+msgid "No tours found"
+msgstr "Không có tour nào"
+
+#: includes/class-post-types.php
+msgid "No tours found in Trash"
+msgstr "Không có tour nào trong thùng rác"
+
+#: includes/admin/views/departures-page.php includes/class-post-types.php
+msgid "All tours"
+msgstr "Tất cả tour"
+
+#: includes/class-post-types.php
+msgid "Hotels"
+msgstr "Khách sạn"
+
+#: includes/class-post-types.php
+msgid "Add hotel"
+msgstr "Thêm khách sạn"
+
+#: includes/class-post-types.php
+msgid "Add new hotel"
+msgstr "Thêm khách sạn mới"
+
+#: includes/class-post-types.php
+msgid "Edit hotel"
+msgstr "Sửa khách sạn"
+
+#: includes/class-post-types.php
+msgid "New hotel"
+msgstr "Khách sạn mới"
+
+#: includes/class-post-types.php
+msgid "View hotel"
+msgstr "Xem khách sạn"
+
+#: includes/class-post-types.php
+msgid "Search hotels"
+msgstr "Tìm khách sạn"
+
+#: includes/class-post-types.php
+msgid "No hotels found"
+msgstr "Không có khách sạn nào"
+
+#: includes/class-post-types.php
+msgid "No hotels found in Trash"
+msgstr "Không có khách sạn nào trong thùng rác"
+
+#: includes/class-post-types.php
+msgid "Destinations"
+msgstr "Điểm đến"
+
+#: includes/class-post-types.php
+msgid "Tour types"
+msgstr "Loại tour"
+
+#: includes/class-post-types.php
+msgid "Departure points"
+msgstr "Điểm khởi hành"
+
+#: includes/class-post-types.php includes/integrations/class-bricks.php
+msgid "Departure point"
+msgstr "Điểm khởi hành"
+
+#: includes/class-post-types.php
+msgid "Add %s"
+msgstr "Thêm %s"
+
+#: includes/class-post-types.php
+msgid "Edit %s"
+msgstr "Sửa %s"
+
+#: includes/class-tour-meta.php
+msgid "Days"
+msgstr "Số ngày"
+
+#: includes/admin/class-admin.php includes/class-tour-meta.php
+msgid "Nights"
+msgstr "Số đêm"
+
+#: includes/class-tour-meta.php
+msgid "Custom duration label"
+msgstr "Nhãn thời lượng tùy chỉnh"
+
+#: includes/class-tour-meta.php
+msgid "Optional, e.g. \"Half day\". Overrides days/nights."
+msgstr "Không bắt buộc, ví dụ \"Nửa ngày\". Thay cho số ngày/đêm."
+
+#: includes/class-tour-meta.php
+msgid "Booking mode"
+msgstr "Hình thức đặt"
+
+#: includes/class-tour-meta.php
+msgid "Scheduled departures"
+msgstr "Lịch khởi hành cố định"
+
+#: includes/class-tour-meta.php
+msgid "Private / group tour on request"
+msgstr "Tour riêng / tour đoàn theo yêu cầu"
+
+#: includes/class-tour-meta.php
+msgid "Both"
+msgstr "Cả hai"
+
+#: includes/class-tour-meta.php
+msgid ""
+"The first image is shown large. The featured image is used if the gallery is"
+" empty."
+msgstr "Ảnh đầu tiên hiển thị lớn. Nếu chưa có bộ ảnh sẽ dùng ảnh đại diện."
+
+#: includes/class-tour-meta.php
+msgid "Prices & guests"
+msgstr "Giá & khách"
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Adult price"
+msgstr "Giá người lớn"
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Child price"
+msgstr "Giá trẻ em"
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Infant price"
+msgstr "Giá em bé"
+
+#: includes/class-tour-meta.php
+msgid "Compare-at price (crossed out)"
+msgstr "Giá gốc (gạch ngang)"
+
+#: includes/class-tour-meta.php
+msgid "Adult label"
+msgstr "Nhãn người lớn"
+
+#: includes/class-tour-meta.php
+msgid "Adult (12+)"
+msgstr "Người lớn (từ 12 tuổi)"
+
+#: includes/class-tour-meta.php
+msgid "Child label"
+msgstr "Nhãn trẻ em"
+
+#: includes/class-tour-meta.php
+msgid "Child (5–11)"
+msgstr "Trẻ em (5–11 tuổi)"
+
+#: includes/class-tour-meta.php
+msgid "Infant label"
+msgstr "Nhãn em bé"
+
+#: includes/class-tour-meta.php
+msgid "Infant (under 5)"
+msgstr "Em bé (dưới 5 tuổi)"
+
+#: includes/class-tour-meta.php
+msgid "Children occupy a seat"
+msgstr "Trẻ em chiếm chỗ"
+
+#: includes/class-tour-meta.php
+msgid "Infants occupy a seat"
+msgstr "Em bé chiếm chỗ"
+
+#: includes/class-tour-meta.php
+msgid "Minimum guests per booking"
+msgstr "Số khách tối thiểu mỗi booking"
+
+#: includes/class-tour-meta.php
+msgid "Maximum guests per booking"
+msgstr "Số khách tối đa mỗi booking"
+
+#: includes/class-tour-meta.php
+msgid "0 = limited only by seats left."
+msgstr "0 = chỉ giới hạn theo số chỗ còn."
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Default seats per departure"
+msgstr "Số chỗ mặc định mỗi chuyến"
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Stop booking (hours before departure)"
+msgstr "Ngừng nhận đặt (số giờ trước giờ khởi hành)"
+
+#: includes/class-tour-meta.php
+msgid "Day by day"
+msgstr "Lịch trình từng ngày"
+
+#: includes/class-tour-meta.php includes/integrations/class-acf.php
+msgid "Add day"
+msgstr "Thêm ngày"
+
+#: includes/class-tour-meta.php includes/integrations/class-acf.php
+msgid "Title"
+msgstr "Tiêu đề"
+
+#: includes/class-tour-meta.php
+msgid "Day 1: Ho Chi Minh City – Da Lat"
+msgstr "Ngày 1: TP. Hồ Chí Minh – Đà Lạt"
+
+#: includes/class-tour-meta.php includes/integrations/class-acf.php
+msgid "Details"
+msgstr "Chi tiết"
+
+#: includes/class-tour-meta.php
+msgid "Services"
+msgstr "Dịch vụ"
+
+#: includes/class-tour-meta.php
+msgid "Surcharges (information)"
+msgstr "Phụ thu (thông tin)"
+
+#: includes/class-tour-meta.php
+msgid "One per line, e.g. \"Single room: 500,000\"."
+msgstr "Mỗi dòng một mục, ví dụ \"Phòng đơn: 500.000\"."
+
+#: includes/class-tour-meta.php
+msgid "Pickup & add-ons"
+msgstr "Điểm đón & dịch vụ thêm"
+
+#: includes/class-tour-meta.php
+msgid "Add pickup point"
+msgstr "Thêm điểm đón"
+
+#: includes/class-tour-meta.php
+msgid "Place"
+msgstr "Địa điểm"
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Time"
+msgstr "Giờ"
+
+#: includes/class-tour-meta.php
+msgid "Surcharge / guest"
+msgstr "Phụ thu / khách"
+
+#: includes/class-tour-meta.php
+msgid "Add-on services"
+msgstr "Dịch vụ thêm"
+
+#: includes/class-tour-meta.php
+msgid "Add service"
+msgstr "Thêm dịch vụ"
+
+#: includes/class-tour-meta.php
+msgid "Service"
+msgstr "Dịch vụ"
+
+#: includes/class-tour-meta.php
+msgid "Single room"
+msgstr "Phòng đơn"
+
+#: includes/class-tour-meta.php
+msgid "Price"
+msgstr "Giá"
+
+#: includes/class-tour-meta.php
+msgid "Charged"
+msgstr "Tính phí"
+
+#: includes/class-tour-meta.php
+msgid "Per booking (quantity)"
+msgstr "Theo booking (số lượng)"
+
+#: includes/class-tour-meta.php
+msgid "Per guest"
+msgstr "Theo khách"
+
+#: includes/class-tour-meta.php
+msgid "Meeting / check-in information"
+msgstr "Thông tin tập trung / làm thủ tục"
+
+#: includes/class-tour-meta.php
+msgid "Fixed amount per guest"
+msgstr "Số tiền cố định mỗi khách"
+
+#: includes/class-tour-meta.php
+msgid "Use global setting"
+msgstr "Dùng cài đặt chung"
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Not needed"
+msgstr "Không cần"
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Collect after booking (optional)"
+msgstr "Thu sau khi đặt (không bắt buộc)"
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Collect after booking (required)"
+msgstr "Thu sau khi đặt (bắt buộc)"
+
+#: includes/class-tour-meta.php
+msgid "Room booking with this tour"
+msgstr "Đặt phòng kèm tour này"
+
+#: includes/class-tour-meta.php
+msgid "Off"
+msgstr "Tắt"
+
+#: includes/class-tour-meta.php
+msgid "Optional – guests may add rooms"
+msgstr "Tùy chọn – khách có thể thêm phòng"
+
+#: includes/class-tour-meta.php
+msgid "Required – guests must choose rooms"
+msgstr "Bắt buộc – khách phải chọn phòng"
+
+#: includes/class-tour-meta.php
+msgid ""
+"Use \"Optional\" when accommodation is not in the tour price, or to sell "
+"room upgrades."
+msgstr ""
+"Chọn \"Tùy chọn\" khi giá tour chưa gồm lưu trú, hoặc để bán nâng hạng "
+"phòng."
+
+#: includes/class-tour-meta.php
+msgid "Hotels offered"
+msgstr "Khách sạn áp dụng"
+
+#: includes/class-tour-meta.php
+msgid "Check-in day (days after departure)"
+msgstr "Ngày nhận phòng (số ngày sau ngày khởi hành)"
+
+#: includes/class-tour-meta.php
+msgid "0 = the departure day."
+msgstr "0 = ngày khởi hành."
+
+#: includes/class-tour-meta.php
+msgid "Empty = number of nights of the tour."
+msgstr "Để trống = số đêm của tour."
+
+#: includes/class-tour-meta.php
+msgid "Tour details"
+msgstr "Thông tin tour"
+
+#: includes/class-tour-meta.php
+msgid "Departure schedule"
+msgstr "Lịch khởi hành"
+
+#: includes/admin/class-admin.php includes/admin/class-settings.php
+#: includes/admin/views/rooms-box.php includes/class-tour-meta.php
+msgid "Remove"
+msgstr "Xóa"
+
+#: includes/class-tour-meta.php
+msgid "Add images"
+msgstr "Thêm ảnh"
+
+#: includes/class-tour-meta.php
+msgid "No hotels yet. Add hotels under Tours → Hotels."
+msgstr "Chưa có khách sạn. Thêm khách sạn tại Tour → Khách sạn."
+
+#: includes/class-tour-meta.php
+msgid "Drag to reorder"
+msgstr "Kéo để sắp xếp"
+
+#: includes/class-tour-meta.php
+msgid "Save the tour as a draft first, then add departures."
+msgstr "Hãy lưu nháp tour trước, sau đó thêm lịch khởi hành."
+
+#: includes/class-departures.php
+msgid "Invalid date."
+msgstr "Ngày không hợp lệ."
+
+#: includes/class-departures.php
+msgid "Capacity cannot be lower than the %d seats already booked or held."
+msgstr "Sức chứa không được thấp hơn %d chỗ đã đặt hoặc đang giữ."
+
+#: includes/class-departures.php
+msgid "Tour and date are required."
+msgstr "Cần có tour và ngày."
+
+#: includes/class-departures.php
+msgid "This departure has bookings. Close or cancel it instead of deleting."
+msgstr "Chuyến này đã có booking. Hãy đóng hoặc hủy chuyến thay vì xóa."
+
+#: includes/class-departures.php
+msgid "Choose at least one weekday."
+msgstr "Chọn ít nhất một ngày trong tuần."
+
+#: includes/admin/class-settings.php
+msgid "Tour Booking settings"
+msgstr "Cài đặt Tour Booking"
+
+#: includes/admin/class-admin.php includes/admin/class-settings.php
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/admin/class-settings.php
+msgid "Booking rules"
+msgstr "Quy tắc đặt tour"
+
+#: includes/admin/class-settings.php
+msgid "Seat hold while paying (minutes)"
+msgstr "Thời gian giữ chỗ khi thanh toán (phút)"
+
+#: includes/admin/class-settings.php
+msgid ""
+"Seats are reserved this long after \"Book now\". Expired holds are released "
+"automatically."
+msgstr ""
+"Chỗ được giữ trong khoảng thời gian này sau khi bấm \"Đặt tour\". Hết hạn sẽ"
+" tự trả chỗ."
+
+#: includes/admin/class-settings.php
+msgid "Hold for bank transfer / offline orders (hours)"
+msgstr "Giữ chỗ cho đơn chuyển khoản / thanh toán sau (giờ)"
+
+#: includes/admin/class-settings.php
+msgid "0 = keep seats until staff cancels the order."
+msgstr "0 = giữ chỗ cho đến khi nhân viên hủy đơn."
+
+#: includes/admin/class-settings.php
+msgid "Date search window (days)"
+msgstr "Khoảng tìm theo ngày (ngày)"
+
+#: includes/admin/class-settings.php
+msgid ""
+"Searching a date shows tours departing on that date up to this many days "
+"later."
+msgstr ""
+"Khi tìm theo ngày, hiển thị các tour khởi hành từ ngày đó đến số ngày sau."
+
+#: includes/admin/class-settings.php
+msgid "\"My booking\" page"
+msgstr "Trang \"Booking của tôi\""
+
+#: includes/admin/class-settings.php
+msgid "Page containing the [tbk_manage_booking] shortcode."
+msgstr "Trang chứa shortcode [tbk_manage_booking]."
+
+#: includes/admin/class-settings.php
+msgid "Tour URL base"
+msgstr "Đường dẫn tour"
+
+#: includes/admin/class-settings.php
+msgid "e.g. \"tours\" → /tours/da-lat-3-days/. Permalinks are refreshed on save."
+msgstr "Ví dụ \"tours\" → /tours/da-lat-3-ngay/. Permalink được làm mới khi lưu."
+
+#: includes/admin/class-settings.php
+msgid "Hotel booking"
+msgstr "Đặt phòng khách sạn"
+
+#: includes/admin/class-settings.php
+msgid "Enable hotels and room booking"
+msgstr "Bật khách sạn và đặt phòng"
+
+#: includes/admin/class-settings.php
+msgid ""
+"Adds Tours → Hotels. Rooms can be booked on their own or together with a "
+"tour."
+msgstr "Thêm mục Tour → Khách sạn. Phòng có thể đặt riêng hoặc kèm tour."
+
+#: includes/admin/class-settings.php
+msgid "Hotel URL base"
+msgstr "Đường dẫn khách sạn"
+
+#: includes/admin/class-settings.php
+msgid "e.g. \"hotels\" → /hotels/sunrise-resort/."
+msgstr "Ví dụ \"hotels\" → /hotels/sunrise-resort/."
+
+#: includes/admin/class-settings.php
+msgid "Hotel archive hero image"
+msgstr "Ảnh đầu trang danh sách khách sạn"
+
+#: includes/admin/class-settings.php
+msgid "Design"
+msgstr "Giao diện"
+
+#: includes/admin/class-settings.php
+msgid "Tour page templates"
+msgstr "Template trang tour"
+
+#: includes/admin/class-settings.php
+msgid ""
+"Auto = plugin layout, except when Bricks is the active theme (build "
+"templates in Bricks instead)."
+msgstr ""
+"Tự động = dùng bố cục của plugin, trừ khi Bricks là theme đang dùng (khi đó "
+"dựng template trong Bricks)."
+
+#: includes/admin/class-settings.php
+msgid "Auto"
+msgstr "Tự động"
+
+#: includes/admin/class-settings.php
+msgid "Always use plugin layout"
+msgstr "Luôn dùng bố cục của plugin"
+
+#: includes/admin/class-settings.php
+msgid "Never (theme / builder decides)"
+msgstr "Không dùng (theme / builder quyết định)"
+
+#: includes/admin/class-settings.php
+msgid "Background"
+msgstr "Màu nền"
+
+#: includes/admin/class-settings.php
+msgid "Text"
+msgstr "Màu chữ"
+
+#: includes/admin/class-settings.php
+msgid "Booking button / accent"
+msgstr "Nút đặt tour / màu nhấn"
+
+#: includes/admin/class-settings.php
+msgid "Borders"
+msgstr "Màu viền"
+
+#: includes/admin/class-settings.php
+msgid "Corner radius (px)"
+msgstr "Bo góc (px)"
+
+#: includes/admin/class-settings.php
+msgid "Font family"
+msgstr "Font chữ"
+
+#: includes/admin/class-settings.php
+msgid "Leave empty to inherit the theme font."
+msgstr "Để trống để dùng font của theme."
+
+#: includes/admin/class-settings.php
+msgid "Load the font from Google Fonts"
+msgstr "Tải font từ Google Fonts"
+
+#: includes/admin/class-settings.php
+msgid "Tour archive hero image"
+msgstr "Ảnh đầu trang danh sách tour"
+
+#: includes/admin/class-settings.php
+msgid "Destinations and tour types can have their own image."
+msgstr "Điểm đến và loại tour có thể có ảnh riêng."
+
+#: includes/admin/class-settings.php
+msgid "Emails"
+msgstr "Email"
+
+#: includes/admin/class-settings.php
+msgid "Send booking emails"
+msgstr "Gửi email booking"
+
+#: includes/admin/class-settings.php
+msgid ""
+"Confirmation, awaiting payment, request received, cancellation. WooCommerce "
+"order emails are sent as usual."
+msgstr ""
+"Xác nhận, chờ thanh toán, đã nhận yêu cầu, hủy booking. Email đơn hàng "
+"WooCommerce vẫn gửi như bình thường."
+
+#: includes/admin/class-settings.php
+msgid "Staff notification email"
+msgstr "Email nhận thông báo của nhân viên"
+
+#: includes/admin/class-settings.php
+msgid "Defaults to the site admin email. Separate several with commas."
+msgstr "Mặc định là email quản trị. Nhiều địa chỉ cách nhau bằng dấu phẩy."
+
+#: includes/admin/class-settings.php
+msgid "\"From\" name"
+msgstr "Tên người gửi"
+
+#: includes/admin/class-settings.php
+msgid "Email footer"
+msgstr "Chân email"
+
+#: includes/admin/class-settings.php
+msgid "Company address, hotline, etc."
+msgstr "Địa chỉ công ty, hotline..."
+
+#: includes/admin/class-settings.php
+msgid "Updates & data"
+msgstr "Cập nhật & dữ liệu"
+
+#: includes/admin/class-settings.php
+msgid "GitHub repository"
+msgstr "GitHub repository"
+
+#: includes/admin/class-settings.php
+msgid ""
+"owner/repo – updates are installed from its latest release. For a private "
+"repository add define( 'TBK_GITHUB_TOKEN', '...' ); to wp-config.php."
+msgstr ""
+"owner/repo – bản cập nhật được cài từ release mới nhất. Với repository riêng"
+" tư, thêm define( 'TBK_GITHUB_TOKEN', '...' ); vào wp-config.php."
+
+#: includes/admin/class-settings.php
+msgid "Delete all booking data when the plugin is deleted"
+msgstr "Xóa toàn bộ dữ liệu booking khi xóa plugin"
+
+#: includes/admin/class-settings.php
+msgid "Enabled"
+msgstr "Bật"
+
+#: includes/admin/class-admin.php includes/admin/class-settings.php
+#: includes/admin/views/rooms-box.php
+msgid "Choose image"
+msgstr "Chọn ảnh"
+
+#: includes/admin/class-settings.php
+msgid "Version"
+msgstr "Phiên bản"
+
+#: includes/admin/class-settings.php
+msgid "Check for updates now"
+msgstr "Kiểm tra cập nhật ngay"
+
+#: includes/admin/class-settings.php
+msgid "Shortcodes"
+msgstr "Shortcode"
+
+#: includes/admin/class-settings.php
+msgid "Search bar: destination, date, guests."
+msgstr "Thanh tìm kiếm: điểm đến, ngày đi, số khách."
+
+#: includes/admin/class-settings.php
+msgid "Tour grid with filters."
+msgstr "Danh sách tour kèm bộ lọc."
+
+#: includes/admin/class-settings.php
+msgid "Booking card (empty id = current tour)."
+msgstr "Thẻ đặt tour (id trống = tour hiện tại)."
+
+#: includes/admin/class-settings.php
+msgid "Upcoming departures table."
+msgstr "Bảng lịch khởi hành sắp tới."
+
+#: includes/admin/class-settings.php
+msgid "Private / group tour request form."
+msgstr "Form yêu cầu tour riêng / tour đoàn."
+
+#: includes/admin/class-settings.php
+msgid "Full tour page layout."
+msgstr "Toàn bộ bố cục trang tour."
+
+#: includes/admin/class-settings.php
+msgid "Individual tour sections."
+msgstr "Từng phần của trang tour."
+
+#: includes/admin/class-settings.php
+msgid "Hotel search bar: destination, check-in, check-out, guests."
+msgstr "Thanh tìm khách sạn: điểm đến, ngày nhận, ngày trả, số khách."
+
+#: includes/admin/class-settings.php
+msgid "Hotel grid."
+msgstr "Danh sách khách sạn."
+
+#: includes/admin/class-settings.php
+msgid ""
+"Room booking card, room list, full hotel layout (empty id = current hotel)."
+msgstr ""
+"Thẻ đặt phòng, danh sách phòng, toàn bộ bố cục khách sạn (id trống = khách "
+"sạn hiện tại)."
+
+#: includes/admin/class-settings.php
+msgid "Customer booking page (status + passenger details)."
+msgstr "Trang booking của khách (trạng thái + thông tin hành khách)."
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+msgid "Bookings"
+msgstr "Booking"
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+msgid "Departures"
+msgstr "Lịch khởi hành"
+
+#: includes/admin/class-admin.php
+msgid "Delete this departure?"
+msgstr "Xóa lịch khởi hành này?"
+
+#: includes/admin/class-admin.php
+msgid "Apply to the selected departures?"
+msgstr "Áp dụng cho các chuyến đã chọn?"
+
+#: includes/admin/class-admin.php
+msgid "Error"
+msgstr "Lỗi"
+
+#: includes/admin/class-admin.php
+msgid "No departures yet. Add one or generate a recurring schedule below."
+msgstr "Chưa có lịch khởi hành. Thêm từng ngày hoặc tạo lịch lặp bên dưới."
+
+#: includes/admin/class-admin.php
+msgid "Choose images"
+msgstr "Chọn ảnh"
+
+#: includes/admin/class-admin.php
+msgid "Use images"
+msgstr "Dùng các ảnh này"
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+#: includes/admin/views/rates-box.php
+msgid "Open"
+msgstr "Mở bán"
+
+#: includes/admin/class-admin.php
+msgid "Edit"
+msgstr "Sửa"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+msgid "Save"
+msgstr "Lưu"
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Cancel"
+msgstr "Hủy"
+
+#: includes/admin/class-admin.php
+msgid "Delete"
+msgstr "Xóa"
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+msgid "Passenger list"
+msgstr "Danh sách hành khách"
+
+#: includes/admin/class-admin.php includes/admin/views/departures-box.php
+msgid "tour price"
+msgstr "giá tour"
+
+#: includes/admin/class-admin.php
+msgid "Delete this room type?"
+msgstr "Xóa hạng phòng này?"
+
+#: includes/admin/class-admin.php
+msgid "No room types yet. Add the first one below."
+msgstr "Chưa có hạng phòng. Thêm hạng phòng đầu tiên bên dưới."
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/rooms-box.php
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Inactive"
+msgstr "Ngừng bán"
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Add room type"
+msgstr "Thêm hạng phòng"
+
+#: includes/admin/class-admin.php
+msgid "Edit room type"
+msgstr "Sửa hạng phòng"
+
+#: includes/admin/class-admin.php
+msgid "rooms"
+msgstr "phòng"
+
+#: includes/admin/class-admin.php
+msgid "closed"
+msgstr "đóng"
+
+#: includes/admin/class-admin.php
+msgid "Choose at least one room type."
+msgstr "Chọn ít nhất một hạng phòng."
+
+#: includes/admin/class-admin.php
+msgid "weekend"
+msgstr "cuối tuần"
+
+#: includes/admin/class-admin.php
+msgid ""
+"Tour Booking: WooCommerce is not active. Customers can still book, but "
+"bookings wait for offline payment confirmed by staff."
+msgstr ""
+"Tour Booking: WooCommerce chưa được kích hoạt. Khách vẫn đặt được, nhưng "
+"booking sẽ chờ nhân viên xác nhận thanh toán thủ công."
+
+#: includes/admin/class-admin.php
+msgid "Tour Booking is active."
+msgstr "Tour Booking đã được kích hoạt."
+
+#: includes/admin/class-admin.php
+msgid "Create your first tour"
+msgstr "Tạo tour đầu tiên"
+
+#: includes/admin/class-admin.php
+msgid "Price from"
+msgstr "Giá từ"
+
+#: includes/admin/class-admin.php
+msgid "Export CSV"
+msgstr "Xuất CSV"
+
+#: includes/admin/class-admin.php
+msgid "Search bookings"
+msgstr "Tìm booking"
+
+#: includes/admin/class-admin.php
+msgid ""
+"Not enough seats or rooms left. Tick \"ignore capacity\" to confirm anyway."
+msgstr ""
+"Không còn đủ chỗ hoặc phòng. Đánh dấu \"Bỏ qua sức chứa\" để vẫn xác nhận."
+
+#: includes/admin/class-admin.php
+msgid "Status updated."
+msgstr "Đã cập nhật trạng thái."
+
+#: includes/admin/class-admin.php
+msgid "Booking moved to the new departure."
+msgstr "Đã chuyển booking sang chuyến mới."
+
+#: includes/admin/class-admin.php
+msgid "Booking updated."
+msgstr "Đã cập nhật booking."
+
+#: includes/admin/class-admin.php
+msgid "Passengers saved."
+msgstr "Đã lưu hành khách."
+
+#: includes/admin/class-admin.php
+msgid "Enter the quoted amount."
+msgstr "Nhập số tiền báo giá."
+
+#: includes/admin/class-admin.php
+msgid "Quote saved. Payment link sent to the customer (order #%s)."
+msgstr "Đã lưu báo giá. Đã gửi link thanh toán cho khách (đơn #%s)."
+
+#: includes/admin/class-admin.php
+msgid "Quote saved."
+msgstr "Đã lưu báo giá."
+
+#: includes/admin/class-admin.php
+msgid "WooCommerce is required to send payment links."
+msgstr "Cần WooCommerce để gửi link thanh toán."
+
+#: includes/admin/class-admin.php
+msgid "Payment link sent to the customer (order #%s)."
+msgstr "Đã gửi link thanh toán cho khách (đơn #%s)."
+
+#: includes/admin/class-admin.php
+msgid "Enter an amount."
+msgstr "Nhập số tiền."
+
+#: includes/admin/class-admin.php
+msgid "Payment recorded."
+msgstr "Đã ghi nhận thanh toán."
+
+#: includes/admin/class-admin.php
+msgid "Email sent."
+msgstr "Đã gửi email."
+
+#: includes/admin/class-admin.php
+msgid "Nothing to do."
+msgstr "Không có thao tác nào."
+
+#: includes/admin/class-admin.php
+msgid "Passenger"
+msgstr "Hành khách"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+msgid "Type"
+msgstr "Loại"
+
+#: includes/admin/class-admin.php
+msgid "Contact"
+msgstr "Người liên hệ"
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+msgid "Tour / hotel"
+msgstr "Tour / khách sạn"
+
+#: includes/admin/class-admin.php
+msgid "Infants"
+msgstr "Em bé"
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+msgid "Order"
+msgstr "Đơn hàng"
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+msgid "Created"
+msgstr "Ngày tạo"
+
+#: includes/admin/class-admin.php
+msgid "Cover image"
+msgstr "Ảnh bìa"
+
+#: includes/admin/class-admin.php
+msgid "Used as the hero image of this archive page."
+msgstr "Dùng làm ảnh đầu trang của trang lưu trữ này."
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Room type"
+msgstr "Hạng phòng"
+
+#: includes/admin/class-admin.php
+msgid "Extra beds"
+msgstr "Giường phụ"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Booking"
+msgstr "Booking"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Total / paid"
+msgstr "Tổng / đã trả"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "All tours & hotels"
+msgstr "Tất cả tour & khách sạn"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Departure from"
+msgstr "Khởi hành từ ngày"
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php includes/admin/views/rates-box.php
+msgid "To"
+msgstr "Đến"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Departure to"
+msgstr "Khởi hành đến ngày"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Filter"
+msgstr "Lọc"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Clear"
+msgstr "Bỏ lọc"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Passenger list (CSV)"
+msgstr "Danh sách hành khách (CSV)"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "No bookings found."
+msgstr "Không có booking nào."
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Order #%d"
+msgstr "Đơn #%d"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "requested"
+msgstr "yêu cầu"
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Due"
+msgstr "Còn nợ"
+
+#: includes/admin/views/rooms-box.php
+msgid "Sleeps"
+msgstr "Sức chứa"
+
+#: includes/admin/views/rates-box.php includes/admin/views/rooms-box.php
+msgid "Price / night"
+msgstr "Giá / đêm"
+
+#: includes/admin/views/rooms-box.php
+msgid "Name"
+msgstr "Tên"
+
+#: includes/admin/views/rooms-box.php
+msgid "Deluxe Double, sea view"
+msgstr "Deluxe Double, hướng biển"
+
+#: includes/admin/views/rooms-box.php
+msgid "Number of rooms"
+msgstr "Số phòng"
+
+#: includes/admin/views/rooms-box.php
+msgid "Max adults"
+msgstr "Người lớn tối đa"
+
+#: includes/admin/views/rooms-box.php
+msgid "Max children"
+msgstr "Trẻ em tối đa"
+
+#: includes/admin/views/rooms-box.php
+msgid "Weekend price / night"
+msgstr "Giá cuối tuần / đêm"
+
+#: includes/admin/views/rooms-box.php
+msgid "same as above"
+msgstr "giống giá thường"
+
+#: includes/admin/views/rooms-box.php
+msgid "Extra beds allowed / room"
+msgstr "Giường phụ tối đa / phòng"
+
+#: includes/admin/views/rooms-box.php
+msgid "Extra bed / night"
+msgstr "Giường phụ / đêm"
+
+#: includes/admin/views/rooms-box.php
+msgid "Beds"
+msgstr "Giường"
+
+#: includes/admin/views/rooms-box.php
+msgid "1 king bed"
+msgstr "1 giường đôi lớn"
+
+#: includes/admin/views/rooms-box.php
+msgid "Size (m²)"
+msgstr "Diện tích (m²)"
+
+#: includes/admin/views/rooms-box.php
+msgid "View"
+msgstr "Hướng nhìn"
+
+#: includes/admin/views/rooms-box.php
+msgid "Sea view"
+msgstr "Hướng biển"
+
+#: includes/admin/views/rooms-box.php
+msgid "Room amenities (one per line)"
+msgstr "Tiện nghi phòng (mỗi dòng một mục)"
+
+#: includes/admin/views/rooms-box.php
+msgid "Description"
+msgstr "Mô tả"
+
+#: includes/admin/views/rooms-box.php
+msgid "Photo"
+msgstr "Ảnh"
+
+#: includes/admin/views/rooms-box.php
+msgid "Save room type"
+msgstr "Lưu hạng phòng"
+
+#: includes/admin/views/rooms-box.php
+msgid ""
+"Weekend price applies to Friday and Saturday nights. Override any date "
+"(holidays, closures, fewer rooms on sale) in the box below."
+msgstr ""
+"Giá cuối tuần áp dụng cho đêm thứ Sáu và thứ Bảy. Chỉnh riêng từng ngày (lễ,"
+" đóng bán, giảm số phòng mở bán) ở hộp bên dưới."
+
+#: includes/admin/views/departures-page.php
+msgid "Show"
+msgstr "Xem"
+
+#: includes/admin/views/departures-page.php
+msgid "Held / unpaid"
+msgstr "Giữ chỗ / chưa trả"
+
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php
+msgid "Left"
+msgstr "Còn lại"
+
+#: includes/admin/views/departures-page.php
+msgid "Load"
+msgstr "Tỷ lệ lấp đầy"
+
+#: includes/admin/views/departures-page.php
+msgid "No departures in this period."
+msgstr "Không có chuyến nào trong khoảng thời gian này."
+
+#: includes/admin/views/booking-detail.php
+msgid "All bookings"
+msgstr "Tất cả booking"
+
+#: includes/admin/views/booking-detail.php
+msgid ""
+"Payment was received after the seat hold expired and the departure is full. "
+"Confirm anyway (ignore capacity), move the guest to another departure, or "
+"cancel and refund the order."
+msgstr ""
+"Đã nhận thanh toán sau khi hết thời gian giữ chỗ và chuyến đã đầy. Có thể "
+"vẫn xác nhận (bỏ qua sức chứa), chuyển khách sang chuyến khác, hoặc hủy và "
+"hoàn tiền đơn hàng."
+
+#: includes/admin/views/booking-detail.php
+msgid "Trip"
+msgstr "Chuyến đi"
+
+#: includes/admin/views/booking-detail.php
+msgid "all bookings on this departure"
+msgstr "tất cả booking của chuyến này"
+
+#: includes/admin/views/booking-detail.php
+msgid "%1$d of %2$d seats left"
+msgstr "Còn %1$d / %2$d chỗ"
+
+#: includes/admin/views/booking-detail.php
+msgid "%d seat"
+msgid_plural "%d seats"
+msgstr[0] "%d chỗ"
+
+#: includes/admin/views/booking-detail.php
+msgid "Customer notes"
+msgstr "Ghi chú của khách"
+
+#: includes/admin/views/booking-detail.php
+msgid "Price at time of booking"
+msgstr "Giá tại thời điểm đặt"
+
+#: includes/admin/views/booking-detail.php
+msgid "Passengers"
+msgstr "Hành khách"
+
+#: includes/admin/views/booking-detail.php
+msgid "Save passengers"
+msgstr "Lưu hành khách"
+
+#: includes/admin/views/booking-detail.php
+msgid "Customer link"
+msgstr "Link cho khách"
+
+#: includes/admin/views/booking-detail.php
+msgid "Activity"
+msgstr "Lịch sử"
+
+#: includes/admin/views/booking-detail.php
+msgid "Ignore capacity"
+msgstr "Bỏ qua sức chứa"
+
+#: includes/admin/views/booking-detail.php
+msgid "Update status"
+msgstr "Cập nhật trạng thái"
+
+#: includes/admin/views/booking-detail.php
+msgid "Customers are emailed when a booking becomes Confirmed or Cancelled."
+msgstr "Khách được gửi email khi booking chuyển sang Đã xác nhận hoặc Đã hủy."
+
+#: includes/admin/views/booking-detail.php
+msgid "Assign a departure"
+msgstr "Gán lịch khởi hành"
+
+#: includes/admin/views/booking-detail.php
+msgid "Change date"
+msgstr "Đổi ngày"
+
+#: includes/admin/views/booking-detail.php
+msgid "%1$s – %2$d left"
+msgstr "%1$s – còn %2$d"
+
+#: includes/admin/views/booking-detail.php
+msgid "Email the customer"
+msgstr "Gửi email cho khách"
+
+#: includes/admin/views/booking-detail.php
+msgid "Move booking"
+msgstr "Chuyển booking"
+
+#: includes/admin/views/booking-detail.php
+msgid "No upcoming departures for this tour."
+msgstr "Tour này chưa có lịch khởi hành sắp tới."
+
+#: includes/admin/views/booking-detail.php
+msgid "Add one"
+msgstr "Thêm lịch"
+
+#: includes/admin/views/booking-detail.php
+msgid "Send a quote"
+msgstr "Gửi báo giá"
+
+#: includes/admin/views/booking-detail.php
+msgid "Quoted total"
+msgstr "Tổng tiền báo giá"
+
+#: includes/admin/views/booking-detail.php
+msgid ""
+"Creates a WooCommerce order and emails the customer a payment link. The "
+"booking is confirmed automatically when it is paid."
+msgstr ""
+"Tạo một đơn WooCommerce và gửi link thanh toán cho khách. Booking tự động "
+"xác nhận khi khách thanh toán."
+
+#: includes/admin/views/booking-detail.php
+msgid "Save & send quote"
+msgstr "Lưu & gửi báo giá"
+
+#: includes/admin/views/booking-detail.php
+msgid "Payments"
+msgstr "Thanh toán"
+
+#: includes/admin/views/booking-detail.php
+msgid "Request payment of"
+msgstr "Yêu cầu thanh toán số tiền"
+
+#: includes/admin/views/booking-detail.php
+msgid "Email payment link"
+msgstr "Gửi link thanh toán qua email"
+
+#: includes/admin/views/booking-detail.php
+msgid "Record an offline payment"
+msgstr "Ghi nhận thanh toán ngoài hệ thống"
+
+#: includes/admin/views/booking-detail.php
+msgid "Confirm the booking"
+msgstr "Xác nhận booking"
+
+#: includes/admin/views/booking-detail.php
+msgid "Record payment"
+msgstr "Ghi nhận thanh toán"
+
+#: includes/admin/views/booking-detail.php
+msgid "Add internal note"
+msgstr "Thêm ghi chú nội bộ"
+
+#: includes/admin/views/booking-detail.php
+msgid "Resend email"
+msgstr "Gửi lại email"
+
+#: includes/admin/views/booking-detail.php
+msgid "Booking confirmed"
+msgstr "Booking đã xác nhận"
+
+#: includes/admin/views/booking-detail.php
+msgid "Date changed"
+msgstr "Đổi ngày"
+
+#: includes/admin/views/booking-detail.php
+msgid "Send"
+msgstr "Gửi"
+
+#: includes/admin/views/rates-box.php
+msgid "Previous"
+msgstr "Trước"
+
+#: includes/admin/views/rates-box.php
+msgid "Next"
+msgstr "Sau"
+
+#: includes/admin/views/rates-box.php
+msgid "Rooms left / price per night for the next 14 nights."
+msgstr "Số phòng còn / giá mỗi đêm trong 14 đêm tới."
+
+#: includes/admin/views/rates-box.php
+msgid "Change prices or availability for a date range"
+msgstr "Đổi giá hoặc tình trạng phòng theo khoảng ngày"
+
+#: includes/admin/views/rates-box.php
+msgid "Only these nights (none = every night)"
+msgstr "Chỉ các đêm này (không chọn = mọi đêm)"
+
+#: includes/admin/views/rates-box.php
+msgid "unchanged"
+msgstr "giữ nguyên"
+
+#: includes/admin/views/rates-box.php
+msgid "Rooms on sale"
+msgstr "Số phòng mở bán"
+
+#: includes/admin/views/rates-box.php
+msgid "Sales"
+msgstr "Mở / đóng bán"
+
+#: includes/admin/views/rates-box.php
+msgid "Closed (stop sell)"
+msgstr "Đóng bán"
+
+#: includes/admin/views/rates-box.php
+msgid "Reset to default prices"
+msgstr "Về giá mặc định"
+
+#: includes/admin/views/rates-box.php
+msgid "Export arrivals (CSV, next 30 days)"
+msgstr "Xuất danh sách nhận phòng (CSV, 30 ngày tới)"
+
+#: includes/admin/views/rates-box.php
+msgid "Bookings for this hotel"
+msgstr "Booking của khách sạn này"
+
+#: includes/admin/views/departures-box.php
+msgid "Upcoming"
+msgstr "Sắp tới"
+
+#: includes/admin/views/departures-box.php
+msgid "Past"
+msgstr "Đã qua"
+
+#: includes/admin/views/departures-box.php
+msgid "All"
+msgstr "Tất cả"
+
+#: includes/admin/views/departures-box.php
+msgid "Bulk actions"
+msgstr "Thao tác hàng loạt"
+
+#: includes/admin/views/departures-box.php
+msgid "Open for booking"
+msgstr "Mở bán"
+
+#: includes/admin/views/departures-box.php
+msgid "Delete (no bookings only)"
+msgstr "Xóa (chỉ chuyến chưa có booking)"
+
+#: includes/admin/views/departures-box.php
+msgid "Booked"
+msgstr "Đã đặt"
+
+#: includes/admin/views/departures-box.php
+msgid "Held"
+msgstr "Đang giữ"
+
+#: includes/admin/views/departures-box.php
+msgid "Adult / child / infant price"
+msgstr "Giá người lớn / trẻ em / em bé"
+
+#: includes/admin/views/departures-box.php
+msgid ""
+"Empty price = use the tour price. Capacity cannot go below seats already "
+"booked or held."
+msgstr ""
+"Để trống giá = dùng giá tour. Sức chứa không thể thấp hơn số chỗ đã đặt hoặc"
+" đang giữ."
+
+#: includes/admin/views/departures-box.php
+msgid "Add a single departure"
+msgstr "Thêm một ngày khởi hành"
+
+#: includes/admin/views/departures-box.php
+msgid "Label"
+msgstr "Nhãn"
+
+#: includes/admin/views/departures-box.php
+msgid "e.g. New Year"
+msgstr "ví dụ: Tết Dương lịch"
+
+#: includes/admin/views/departures-box.php
+msgid "Add departure"
+msgstr "Thêm lịch"
+
+#: includes/admin/views/departures-box.php
+msgid "Generate a recurring schedule"
+msgstr "Tạo lịch lặp"
+
+#: includes/admin/views/departures-box.php
+msgid "Every"
+msgstr "Vào các ngày"
+
+#: includes/admin/views/departures-box.php
+msgid "Generate"
+msgstr "Tạo lịch"
+
+#: includes/admin/views/departures-box.php
+msgid ""
+"Existing dates are skipped. Afterwards, edit holidays or special prices "
+"directly in the table."
+msgstr ""
+"Các ngày đã có sẽ được bỏ qua. Sau đó chỉnh riêng ngày lễ hoặc giá đặc biệt "
+"ngay trong bảng."
+
+#: includes/integrations/class-bricks.php
+msgid "Price from (formatted)"
+msgstr "Giá từ (đã định dạng)"
+
+#: includes/integrations/class-bricks.php
+msgid "Price from (number)"
+msgstr "Giá từ (số)"
+
+#: includes/integrations/class-bricks.php
+msgid "Compare-at price"
+msgstr "Giá gốc"
+
+#: includes/integrations/class-bricks.php
+msgid "Duration (days, number)"
+msgstr "Thời lượng (số ngày)"
+
+#: includes/integrations/class-bricks.php
+msgid "Next departure date"
+msgstr "Ngày khởi hành gần nhất"
+
+#: includes/integrations/class-bricks.php
+msgid "Seats left on next departure"
+msgstr "Số chỗ còn của chuyến gần nhất"
+
+#: includes/integrations/class-bricks.php
+msgid "Tagline (ACF)"
+msgstr "Khẩu hiệu (ACF)"
+
+#: includes/integrations/class-bricks.php
+msgid "Badge (ACF)"
+msgstr "Nhãn nổi bật (ACF)"
+
+#: includes/integrations/class-bricks.php
+msgid "Gallery (images)"
+msgstr "Bộ ảnh (hình ảnh)"
+
+#: includes/integrations/class-bricks.php
+msgid "Key facts (HTML)"
+msgstr "Thông tin chính (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Highlights (HTML)"
+msgstr "Điểm nổi bật (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Itinerary (HTML)"
+msgstr "Lịch trình (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Included / not included (HTML)"
+msgstr "Bao gồm / không bao gồm (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Pickup points (HTML)"
+msgstr "Điểm đón (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Cancellation policy (HTML)"
+msgstr "Chính sách hủy (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "FAQ (HTML)"
+msgstr "Câu hỏi thường gặp (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Departures table (HTML)"
+msgstr "Bảng lịch khởi hành (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Booking form (HTML)"
+msgstr "Form đặt tour (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: stars (★★★)"
+msgstr "Khách sạn: hạng sao (★★★)"
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: stars (number)"
+msgstr "Khách sạn: hạng sao (số)"
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: address"
+msgstr "Khách sạn: địa chỉ"
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: check-in time"
+msgstr "Khách sạn: giờ nhận phòng"
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: check-out time"
+msgstr "Khách sạn: giờ trả phòng"
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: room list (HTML)"
+msgstr "Khách sạn: danh sách phòng (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: booking form (HTML)"
+msgstr "Khách sạn: form đặt phòng (HTML)"
+
+#: includes/integrations/class-bricks.php
+msgid "Tour Booking"
+msgstr "Tour Booking"
+
+#: includes/integrations/class-acf.php
+msgid "Tagline"
+msgstr "Khẩu hiệu"
+
+#: includes/integrations/class-acf.php
+msgid "Short line shown under the tour title."
+msgstr "Dòng ngắn hiển thị dưới tên tour."
+
+#: includes/integrations/class-acf.php
+msgid "Badge"
+msgstr "Nhãn nổi bật"
+
+#: includes/integrations/class-acf.php
+msgid "e.g. \"Best seller\" – available as a Bricks dynamic tag."
+msgstr "ví dụ \"Bán chạy\" – dùng được như dynamic tag trong Bricks."
+
+#: includes/integrations/class-acf.php
+msgid "Video"
+msgstr "Video"
+
+#: includes/integrations/class-acf.php
+msgid "One per line. Leave empty to use the built-in field."
+msgstr "Mỗi dòng một mục. Để trống để dùng trường có sẵn."
+
+#: includes/integrations/class-acf.php
+msgid "Good to know"
+msgstr "Lưu ý"
+
+#: includes/integrations/class-acf.php
+msgid "Gallery (ACF)"
+msgstr "Bộ ảnh (ACF)"
+
+#: includes/integrations/class-acf.php
+msgid "Leave empty to use the built-in gallery."
+msgstr "Để trống để dùng bộ ảnh có sẵn."
+
+#: includes/integrations/class-acf.php
+msgid "Itinerary (ACF)"
+msgstr "Lịch trình (ACF)"
+
+#: includes/integrations/class-acf.php
+msgid "Leave empty to use the built-in itinerary."
+msgstr "Để trống để dùng lịch trình có sẵn."
+
+#: includes/integrations/class-acf.php
+msgid "Tour – editorial content (ACF)"
+msgstr "Tour – nội dung biên tập (ACF)"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Tour booking"
+msgstr "Đặt tour"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Please book tours from the tour page."
+msgstr "Vui lòng đặt tour từ trang tour."
+
+#: includes/integrations/class-woocommerce.php
+msgid "Cart is not available."
+msgstr "Giỏ hàng không khả dụng."
+
+#: includes/integrations/class-woocommerce.php
+msgid "Could not add the booking to the cart."
+msgstr "Không thêm được booking vào giỏ hàng."
+
+#: includes/integrations/class-woocommerce.php
+msgid ""
+"Sorry, the seats or rooms for \"%s\" are no longer available and the booking"
+" was removed from your cart."
+msgstr ""
+"Rất tiếc, chỗ hoặc phòng của \"%s\" không còn và booking đã được xóa khỏi "
+"giỏ hàng."
+
+#: includes/integrations/class-woocommerce.php
+msgid "Seats held until"
+msgstr "Giữ chỗ đến"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Booking total"
+msgstr "Tổng tiền booking"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Pay now (deposit)"
+msgstr "Trả ngay (đặt cọc)"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Balance due later"
+msgstr "Còn lại trả sau"
+
+#: includes/integrations/class-woocommerce.php
+msgid ""
+"Tour booking: seat hold expired before checkout. Seats will be re-checked "
+"when payment arrives."
+msgstr ""
+"Đặt tour: thời gian giữ chỗ đã hết trước khi thanh toán. Số chỗ sẽ được kiểm"
+" tra lại khi nhận tiền."
+
+#: includes/integrations/class-woocommerce.php
+msgid ""
+"Tour booking %s: payment received but the departure is now full. Please "
+"contact the customer."
+msgstr ""
+"Booking %s: đã nhận thanh toán nhưng chuyến đã đầy. Vui lòng liên hệ khách."
+
+#: includes/integrations/class-woocommerce.php
+msgid "Booking %s"
+msgstr "Booking %s"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Tour bookings"
+msgstr "Booking tour"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Amount must be greater than zero."
+msgstr "Số tiền phải lớn hơn 0."
+
+#: includes/integrations/class-woocommerce.php
+msgid "Balance payment"
+msgstr "Thanh toán phần còn lại"
+
+#: includes/integrations/class-woocommerce.php
+msgid "Payment request #%1$s created: %2$s"
+msgstr "Đã tạo yêu cầu thanh toán #%1$s: %2$s"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Tour section"
+msgstr "Phần nội dung tour"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Key facts"
+msgstr "Thông tin chính"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Departures table"
+msgstr "Bảng lịch khởi hành"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Private tour request form"
+msgstr "Form yêu cầu tour riêng"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Full tour layout"
+msgstr "Toàn bộ bố cục tour"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Hotel: room list"
+msgstr "Khách sạn: danh sách phòng"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Hotel: booking form"
+msgstr "Khách sạn: form đặt phòng"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Hotel: full layout"
+msgstr "Khách sạn: toàn bộ bố cục"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Section"
+msgstr "Phần hiển thị"
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Tour ID (empty = current tour)"
+msgstr "ID tour (trống = tour hiện tại)"
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "No content for this tour section yet."
+msgstr "Phần này của tour chưa có nội dung."
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Tour search & grid"
+msgstr "Tìm kiếm & danh sách tour"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Display"
+msgstr "Hiển thị"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Tour grid with filters"
+msgstr "Danh sách tour kèm bộ lọc"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Search bar"
+msgstr "Thanh tìm kiếm"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Hotel grid"
+msgstr "Danh sách khách sạn"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Hotel search bar"
+msgstr "Thanh tìm khách sạn"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Tours per page"
+msgstr "Số tour mỗi trang"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Columns (desktop)"
+msgstr "Số cột (máy tính)"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Show filters"
+msgstr "Hiện bộ lọc"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Destination slug (optional)"
+msgstr "Slug điểm đến (không bắt buộc)"
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Results page URL (empty = tour archive)"
+msgstr "URL trang kết quả (trống = trang danh sách tour)"
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid "Tour booking form"
+msgstr "Form đặt tour"
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid "Sticky on desktop"
+msgstr "Bám theo khi cuộn trên máy tính"
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid "Bottom bar on phones"
+msgstr "Thanh dưới màn hình trên điện thoại"
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid ""
+"Preview a tour (Settings → Template → Populate content) to see the booking "
+"form."
+msgstr ""
+"Hãy xem trước một tour (Settings → Template → Populate content) để thấy form"
+" đặt tour."

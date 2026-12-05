@@ -1,0 +1,2996 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Tour Booking 1.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: tour-booking\n"
+
+#: includes/class-emails.php templates/confirmation.php
+msgid "Your booking is confirmed"
+msgstr ""
+
+#: templates/confirmation.php
+msgid "We have reserved your seats. A confirmation email is on its way."
+msgstr ""
+
+#: templates/confirmation.php
+msgid "We are checking your booking"
+msgstr ""
+
+#: templates/confirmation.php
+msgid ""
+"Your payment arrived after the seat hold expired. Our team will contact you "
+"shortly to confirm your seats or arrange an alternative."
+msgstr ""
+
+#: templates/confirmation.php
+msgid "This booking is no longer active"
+msgstr ""
+
+#: templates/confirmation.php
+msgid "Please contact us if you need help."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php includes/class-emails.php
+#: templates/confirmation.php
+msgid "Request received"
+msgstr ""
+
+#: templates/confirmation.php
+msgid "We will send you a quote shortly."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php includes/functions.php
+#: templates/confirmation.php
+msgid "Awaiting payment"
+msgstr ""
+
+#: templates/confirmation.php
+msgid ""
+"Your seats are held. We will confirm the booking as soon as payment is "
+"received."
+msgstr ""
+
+#: includes/admin/class-admin.php includes/integrations/class-woocommerce.php
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Booking code"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Stay"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Departure"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/admin/views/rooms-box.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-layout.php
+msgid "Rooms"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php templates/parts/booking-widget.php
+#: templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-search-form.php templates/parts/search-form.php
+msgid "Guests"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/integrations/class-woocommerce.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Pickup"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/admin/views/departures-page.php includes/class-frontend.php
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Total"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php templates/confirmation.php
+#: templates/emails/booking.php
+msgid "Paid"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Balance due"
+msgstr ""
+
+#: includes/class-hotel-meta.php templates/confirmation.php
+#: templates/emails/booking.php templates/parts/hotel-layout.php
+msgid "Check-in information"
+msgstr ""
+
+#: templates/confirmation.php templates/emails/booking.php
+msgid "Meeting information"
+msgstr ""
+
+#: templates/confirmation.php
+msgid "Add passenger details"
+msgstr ""
+
+#: templates/confirmation.php
+msgid "View booking"
+msgstr ""
+
+#: templates/archive-hotel.php
+msgid "Choose your dates – we will show hotels with rooms available."
+msgstr ""
+
+#: templates/manage-booking.php
+msgid ""
+"We could not find this booking. Please use the link in your confirmation "
+"email."
+msgstr ""
+
+#: templates/manage-booking.php
+msgid "Open the link in your booking email to view your booking."
+msgstr ""
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+#: templates/manage-booking.php
+msgid "Passenger details"
+msgstr ""
+
+#: templates/manage-booking.php
+msgid ""
+"Please enter the details of every traveller as shown on their ID. This is "
+"required for insurance and check-in."
+msgstr ""
+
+#: templates/manage-booking.php
+msgid "Optional: add traveller details now to speed up check-in."
+msgstr ""
+
+#: templates/manage-booking.php
+msgid "Traveller %1$d · %2$s"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Full name"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/manage-booking.php
+msgid "Gender"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+msgid "Male"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+msgid "Female"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php templates/manage-booking.php
+msgid "Other"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/manage-booking.php
+msgid "Date of birth"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/manage-booking.php
+msgid "ID / passport no."
+msgstr ""
+
+#: templates/manage-booking.php
+msgid "Save passenger details"
+msgstr ""
+
+#: templates/archive-tour.php
+msgid "Pick a destination and date – we will show tours with seats available."
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php includes/admin/views/rooms-box.php
+#: templates/emails/booking.php
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php templates/emails/booking.php
+msgid "Customer"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/emails/booking.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Notes"
+msgstr ""
+
+#: templates/emails/booking.php
+msgid "Open booking"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php templates/emails/booking.php
+msgid "View your booking"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/emails/booking.php templates/parts/hotel-layout.php
+#: templates/parts/tour-layout.php
+msgid "Cancellation policy"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: includes/integrations/class-acf.php templates/parts/hotel-layout.php
+#: templates/parts/tour-layout.php
+msgid "Highlights"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: templates/parts/hotel-layout.php templates/parts/tour-layout.php
+msgid "Overview"
+msgstr ""
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Hotel amenities"
+msgstr ""
+
+#: includes/integrations/class-acf.php templates/parts/hotel-layout.php
+msgid "Map"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/hotel-layout.php templates/parts/tour-layout.php
+msgid "FAQ"
+msgstr ""
+
+#: templates/parts/hotel-layout.php
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Address"
+msgstr ""
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Check-in from"
+msgstr ""
+
+#: includes/class-hotel-meta.php templates/parts/hotel-layout.php
+msgid "Check-out until"
+msgstr ""
+
+#: templates/parts/gallery.php
+msgid "View %d photo"
+msgid_plural "View all %d photos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Book a room"
+msgstr ""
+
+#: includes/admin/views/departures-box.php templates/parts/booking-widget.php
+#: templates/parts/hotel-booking-widget.php
+msgid "Close"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php includes/admin/views/rates-box.php
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-card.php templates/parts/hotel-rooms.php
+#: templates/parts/tour-card.php
+msgid "From"
+msgstr ""
+
+#: templates/parts/hotel-booking-widget.php templates/parts/hotel-card.php
+#: templates/parts/hotel-rooms.php
+msgid "/ night"
+msgstr ""
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Dates"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-search-form.php
+msgid "Check-in"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+#: templates/parts/hotel-search-form.php
+msgid "Check-out"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+msgid "Adults"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/parts/hotel-booking-widget.php
+msgid "Children"
+msgstr ""
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Choose your dates to see available rooms."
+msgstr ""
+
+#: includes/class-tour-meta.php templates/parts/booking-widget.php
+#: templates/parts/hotel-booking-widget.php
+msgid "Payment"
+msgstr ""
+
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+msgid "Pay in full"
+msgstr ""
+
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+msgid "Pay a deposit now"
+msgstr ""
+
+#: templates/parts/booking-widget.php templates/parts/hotel-booking-widget.php
+msgid "Contact details"
+msgstr ""
+
+#: includes/class-frontend.php templates/parts/hotel-booking-widget.php
+msgid "Book rooms"
+msgstr ""
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Rooms are held for you while you complete payment."
+msgstr ""
+
+#: templates/parts/hotel-booking-widget.php
+msgid "Choose dates"
+msgstr ""
+
+#: templates/parts/tour-card.php
+msgid "From %s"
+msgstr ""
+
+#: templates/parts/tour-card.php
+msgid "Next: %s"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/parts/departures-table.php
+#: templates/parts/tour-card.php
+msgid "%d seat left"
+msgid_plural "%d seats left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/tour-card.php
+msgid "Private tour – any date"
+msgstr ""
+
+#: templates/parts/booking-widget.php templates/parts/pickups.php
+#: templates/parts/tour-card.php
+msgid "/ guest"
+msgstr ""
+
+#: includes/class-post-types.php templates/parts/tour-card.php
+msgid "View tour"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Phone"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/parts/booking-widget.php templates/parts/contact-fields.php
+msgid "Email"
+msgstr ""
+
+#: includes/class-post-types.php includes/integrations/class-bricks.php
+#: templates/parts/hotel-search-form.php templates/parts/search-form.php
+msgid "Destination"
+msgstr ""
+
+#: templates/parts/hotel-search-form.php templates/parts/search-form.php
+msgid "All destinations"
+msgstr ""
+
+#: templates/parts/booking-widget.php templates/parts/search-form.php
+msgid "Departure date"
+msgstr ""
+
+#: templates/parts/search-form.php
+msgid "Find tours"
+msgstr ""
+
+#: templates/parts/hotel-search-form.php
+msgid "Find hotels"
+msgstr ""
+
+#: includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/tour-layout.php
+msgid "Itinerary"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/tour-layout.php
+msgid "Included & surcharges"
+msgstr ""
+
+#: includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+#: templates/parts/tour-layout.php
+msgid "Pickup points"
+msgstr ""
+
+#: templates/parts/itinerary.php
+msgid "Expand all"
+msgstr ""
+
+#: templates/parts/itinerary.php
+msgid "Collapse all"
+msgstr ""
+
+#: includes/integrations/class-bricks.php templates/parts/facts.php
+#: templates/parts/filters.php
+msgid "Duration"
+msgstr ""
+
+#: templates/parts/facts.php templates/parts/filters.php
+msgid "Departs from"
+msgstr ""
+
+#: includes/class-post-types.php includes/integrations/class-bricks.php
+#: templates/parts/facts.php templates/parts/filters.php
+msgid "Tour type"
+msgstr ""
+
+#: includes/class-tour-meta.php includes/integrations/class-bricks.php
+#: templates/parts/facts.php
+msgid "Tour code"
+msgstr ""
+
+#: templates/parts/tour-grid.php
+msgid "Tours pagination"
+msgstr ""
+
+#: templates/parts/tour-grid.php
+msgid "No tours match your search."
+msgstr ""
+
+#: templates/parts/tour-grid.php
+msgid "Try another date, fewer guests or a different destination."
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "Any length"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "1 day"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "2–3 days"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "4–6 days"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "7+ days"
+msgstr ""
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Recommended"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/parts/filters.php
+msgid "Next departure"
+msgstr ""
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Price: low to high"
+msgstr ""
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Price: high to low"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "Shortest first"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "%d tour"
+msgid_plural "%d tours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/filters.php
+msgid "departing around %s"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "Filter tours"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php templates/parts/filters.php
+msgid "All types"
+msgstr ""
+
+#: templates/parts/filters.php
+msgid "Anywhere"
+msgstr ""
+
+#: templates/parts/filters.php templates/parts/hotel-grid.php
+msgid "Sort by"
+msgstr ""
+
+#: includes/admin/views/departures-box.php includes/admin/views/rates-box.php
+#: templates/parts/filters.php
+msgid "Apply"
+msgstr ""
+
+#: templates/parts/hotel-grid.php
+msgid "%d hotel"
+msgid_plural "%d hotels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/hotel-grid.php
+msgid "Filter hotels"
+msgstr ""
+
+#: includes/admin/class-admin.php templates/parts/hotel-grid.php
+msgid "Stars"
+msgstr ""
+
+#: templates/parts/hotel-grid.php
+msgid "Any"
+msgstr ""
+
+#: templates/parts/hotel-grid.php
+msgid "No hotels match your search."
+msgstr ""
+
+#: templates/parts/hotel-grid.php
+msgid "Try other dates, fewer guests or a different destination."
+msgstr ""
+
+#: includes/class-tour-meta.php templates/parts/includes.php
+msgid "Included"
+msgstr ""
+
+#: includes/class-tour-meta.php templates/parts/includes.php
+msgid "Not included"
+msgstr ""
+
+#: templates/parts/includes.php
+msgid "Surcharges"
+msgstr ""
+
+#: templates/parts/hotel-card.php
+msgid "View rooms"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Fewer: %s"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "More: %s"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Book this tour"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Join a departure"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/booking-detail.php includes/class-bookings.php
+#: includes/integrations/class-woocommerce.php
+#: templates/parts/booking-widget.php
+msgid "Private tour"
+msgstr ""
+
+#: includes/class-frontend.php templates/parts/booking-widget.php
+msgid "Previous month"
+msgstr ""
+
+#: includes/class-frontend.php templates/parts/booking-widget.php
+msgid "Next month"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Pickup point"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: templates/parts/booking-widget.php
+msgid "Add-ons"
+msgstr ""
+
+#: includes/class-tour-meta.php templates/parts/booking-widget.php
+msgid "Hotel rooms"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "optional"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Choose a departure date to see available rooms."
+msgstr ""
+
+#: includes/class-frontend.php templates/parts/booking-widget.php
+msgid "Book now"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Seats are held for you while you complete payment."
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid ""
+"Choose your preferred date and group size. We will confirm availability and "
+"send a quote."
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Preferred date"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Send request"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Request a quote"
+msgstr ""
+
+#: templates/parts/booking-widget.php
+msgid "Choose date"
+msgstr ""
+
+#: templates/parts/departures-table.php
+msgid "No upcoming departures. Contact us for a private tour."
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php
+#: templates/parts/departures-table.php
+msgid "Date"
+msgstr ""
+
+#: templates/parts/departures-table.php
+msgid "Price / adult"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php
+#: templates/parts/departures-table.php
+msgid "Seats"
+msgstr ""
+
+#: templates/parts/departures-table.php
+msgid "Action"
+msgstr ""
+
+#: includes/class-frontend.php templates/parts/departures-table.php
+msgid "Full"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+#: includes/class-frontend.php templates/parts/departures-table.php
+msgid "Closed"
+msgstr ""
+
+#: templates/parts/departures-table.php
+msgid "Select"
+msgstr ""
+
+#: templates/parts/hotel-rooms.php
+msgid "%d adult"
+msgid_plural "%d adults"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/hotel-rooms.php
+msgid "%d child"
+msgid_plural "%d children"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/hotel-rooms.php
+msgid "Select room"
+msgstr ""
+
+#: includes/class-ajax.php includes/class-hotels.php
+#: includes/class-pricing.php
+msgid "At least one adult is required."
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "This tour requires at least %d guests per booking."
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "Maximum %d guests per booking."
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "Pickup: %s"
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "Invalid pickup point."
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "Please choose a pickup point."
+msgstr ""
+
+#: includes/class-hotels.php includes/class-pricing.php
+msgid "The selected rooms do not fit %d guests. Add a room or an extra bed."
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "Please choose your hotel rooms."
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "This departure is no longer open for booking."
+msgstr ""
+
+#: includes/class-pricing.php
+msgid "Only %d seat left on this departure."
+msgid_plural "Only %d seats left on this departure."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hotels.php
+msgid "Room type not found."
+msgstr ""
+
+#: includes/class-hotels.php
+msgid "Room name is required."
+msgstr ""
+
+#: includes/class-hotels.php
+msgid "This room type has bookings. Set it to inactive instead of deleting."
+msgstr ""
+
+#: includes/class-departures.php includes/class-hotels.php
+msgid "Please choose a valid date range."
+msgstr ""
+
+#: includes/class-departures.php includes/class-hotels.php
+msgid "The date range is too long (maximum 2 years)."
+msgstr ""
+
+#: includes/class-ajax.php includes/class-hotels.php
+msgid "Please choose valid check-in and check-out dates."
+msgstr ""
+
+#: includes/class-hotels.php
+msgid "Invalid room selection."
+msgstr ""
+
+#: includes/class-hotels.php
+msgid "%s is sold out for these dates."
+msgstr ""
+
+#: includes/class-hotels.php
+msgid "Only %1$d × %2$s left for these dates."
+msgstr ""
+
+#: includes/class-hotels.php
+msgid "%1$s · %2$s (%3$d night)"
+msgid_plural "%1$s · %2$s (%3$d nights)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hotels.php
+msgid "Extra bed – %1$s (%2$d night)"
+msgid_plural "Extra bed – %1$s (%2$d nights)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hotels.php
+msgid "Check-in date is in the past."
+msgstr ""
+
+#: includes/class-hotels.php
+msgid "Minimum stay is %d night."
+msgid_plural "Minimum stay is %d nights."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hotels.php
+msgid "Maximum stay is %d night."
+msgid_plural "Maximum stay is %d nights."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hotels.php
+msgid "Please choose at least one room."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php includes/class-hotels.php
+msgid "%d extra bed"
+msgid_plural "%d extra beds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ajax.php
+msgid "Tour not found."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Spam detected."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Please enter your full name."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Please choose a departure date."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Please choose a valid travel date."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid ""
+"Thank you! Your request %s has been sent. We will contact you with a quote "
+"shortly."
+msgstr ""
+
+#: includes/admin/class-admin.php includes/class-ajax.php
+#: includes/class-bookings.php
+msgid "Booking not found."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "This booking can no longer be edited."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Customer updated passenger details."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Passenger details saved. Thank you!"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/class-ajax.php
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "%1$d departures created, %2$d skipped (already existed)."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Done."
+msgstr ""
+
+#: includes/class-ajax.php
+msgid "Hotel not found."
+msgstr ""
+
+#: includes/class-ajax.php includes/class-bookings.php
+msgid "%1$s → %2$s (%3$d night)"
+msgid_plural "%1$s → %2$s (%3$d nights)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ajax.php
+msgid "%d night updated."
+msgid_plural "%d nights updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-installer.php
+msgid "My booking"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/class-bookings.php
+#: includes/class-departures.php
+msgid "Departure not found."
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Could not save the booking. Please try again."
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Could not save the request. Please try again."
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "System"
+msgstr ""
+
+#: includes/class-bookings.php
+msgid ""
+"Payment received after the hold expired and there is no longer enough space "
+"(seats or rooms). Staff action required."
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Departure not found for this tour."
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Not enough seats on the new departure."
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Not enough hotel rooms for the new dates."
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Rescheduled from %1$s to %2$s"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php includes/class-bookings.php
+#: includes/class-post-types.php
+msgid "Hotel"
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Tour + hotel"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-page.php includes/class-bookings.php
+#: includes/class-post-types.php
+msgid "Tour"
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "Payment recorded: %s"
+msgstr ""
+
+#: includes/class-bookings.php
+msgid "%s (requested)"
+msgstr ""
+
+#: includes/class-updater.php
+msgid "See the GitHub releases page."
+msgstr ""
+
+#: includes/class-updater.php
+msgid "Could not rename the plugin folder during the update."
+msgstr ""
+
+#: includes/class-updater.php
+msgid "Check for updates"
+msgstr ""
+
+#: includes/class-updater.php
+msgid ""
+"Tour Booking: a new version is available. Use the \"update now\" link below."
+msgstr ""
+
+#: includes/class-updater.php
+msgid "Tour Booking is up to date."
+msgstr ""
+
+#: includes/class-updater.php
+msgid ""
+"Tour Booking: could not reach GitHub. Check the repository in Tour Booking →"
+" Settings → Updates (and TBK_GITHUB_TOKEN for private repositories)."
+msgstr ""
+
+#: includes/class-cron.php
+msgid "Every 5 minutes (Tour Booking)"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Star rating"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/integrations/class-acf.php
+msgid "Map embed URL"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/integrations/class-acf.php
+msgid "Google Maps \"embed\" URL."
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Gallery"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "One per line."
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "One per line, e.g. \"Pool\", \"Free Wi-Fi\"."
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Policies & FAQ"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Shown on the confirmation page and emails."
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Add question"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Question"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Answer"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Stay & payment"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Minimum nights"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Maximum nights"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "0 = no limit."
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Deposit"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "No deposit – full payment"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Percentage of total"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Fixed amount per room"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Deposit value"
+msgstr ""
+
+#: includes/class-hotel-meta.php includes/class-tour-meta.php
+msgid "Deposit is required (hide \"pay in full\")"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Hotel details"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/rates-box.php
+#: includes/class-hotel-meta.php
+msgid "Room types"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Prices & availability by date"
+msgstr ""
+
+#: includes/class-hotel-meta.php
+msgid "Save the hotel as a draft first, then add room types."
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Choose a date"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "%d seats left"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "1 seat left"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "No departures this month."
+msgstr ""
+
+#: includes/admin/views/departures-box.php includes/admin/views/rates-box.php
+#: includes/admin/views/rooms-box.php includes/class-frontend.php
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Pay now"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Balance later"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Processing…"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/class-frontend.php
+msgid "Saved"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "%d rooms left"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "1 room left"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "for %d nights"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "for 1 night"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Sleeps %d"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Sold out"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "No rooms available for these dates."
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "Extra bed"
+msgstr ""
+
+#: includes/class-frontend.php
+msgid "night"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "New confirmed booking %s"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "New private tour request %s"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Action required: booking %s was paid but is no longer available"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Your booking is confirmed: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Thank you! Your booking is confirmed. Please review the details below."
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Booking received – awaiting payment: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "We are holding your booking"
+msgstr ""
+
+#: includes/class-emails.php
+msgid ""
+"Your booking has been received. Your seats or rooms are held while we wait "
+"for your payment. We will confirm as soon as payment arrives."
+msgstr ""
+
+#: includes/class-emails.php
+msgid "We received your tour request: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-emails.php
+msgid ""
+"Thank you for your request. Our team will check availability and send you a "
+"quote shortly."
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Booking cancelled: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Your booking was cancelled"
+msgstr ""
+
+#: includes/class-emails.php
+msgid ""
+"Your booking has been cancelled. If you think this is a mistake, please "
+"contact us."
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Your departure date has changed: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-emails.php
+msgid "New departure date"
+msgstr ""
+
+#: includes/class-emails.php
+msgid ""
+"Your booking has been moved to a new departure. The updated details are "
+"below."
+msgstr ""
+
+#: includes/class-emails.php
+msgid "Email \"%1$s\" sent to %2$s"
+msgstr ""
+
+#: includes/functions.php
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/functions.php
+msgid "%d night"
+msgid_plural "%d nights"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/functions.php
+msgid "Seats held"
+msgstr ""
+
+#: includes/admin/views/departures-page.php includes/functions.php
+msgid "Confirmed"
+msgstr ""
+
+#: includes/functions.php
+msgid "Completed"
+msgstr ""
+
+#: includes/functions.php
+msgid "Needs review"
+msgstr ""
+
+#: includes/functions.php
+msgid "Private request"
+msgstr ""
+
+#: includes/functions.php
+msgid "Quoted"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+#: includes/admin/views/departures-page.php includes/functions.php
+msgid "Cancelled"
+msgstr ""
+
+#: includes/functions.php
+msgid "Expired"
+msgstr ""
+
+#: includes/functions.php
+msgid "Adult"
+msgstr ""
+
+#: includes/functions.php
+msgid "Child"
+msgstr ""
+
+#: includes/functions.php
+msgid "Infant"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Tours"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Add tour"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Add new tour"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Edit tour"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "New tour"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Search tours"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "No tours found"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "No tours found in Trash"
+msgstr ""
+
+#: includes/admin/views/departures-page.php includes/class-post-types.php
+msgid "All tours"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Hotels"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Add hotel"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Add new hotel"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Edit hotel"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "New hotel"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "View hotel"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Search hotels"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "No hotels found"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "No hotels found in Trash"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Destinations"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Tour types"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Departure points"
+msgstr ""
+
+#: includes/class-post-types.php includes/integrations/class-bricks.php
+msgid "Departure point"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Add %s"
+msgstr ""
+
+#: includes/class-post-types.php
+msgid "Edit %s"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Days"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/class-tour-meta.php
+msgid "Nights"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Custom duration label"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Optional, e.g. \"Half day\". Overrides days/nights."
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Booking mode"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Scheduled departures"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Private / group tour on request"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Both"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid ""
+"The first image is shown large. The featured image is used if the gallery is"
+" empty."
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Prices & guests"
+msgstr ""
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Adult price"
+msgstr ""
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Child price"
+msgstr ""
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Infant price"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Compare-at price (crossed out)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Adult label"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Adult (12+)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Child label"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Child (5–11)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Infant label"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Infant (under 5)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Children occupy a seat"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Infants occupy a seat"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Minimum guests per booking"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Maximum guests per booking"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "0 = limited only by seats left."
+msgstr ""
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Default seats per departure"
+msgstr ""
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Stop booking (hours before departure)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Day by day"
+msgstr ""
+
+#: includes/class-tour-meta.php includes/integrations/class-acf.php
+msgid "Add day"
+msgstr ""
+
+#: includes/class-tour-meta.php includes/integrations/class-acf.php
+msgid "Title"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Day 1: Ho Chi Minh City – Da Lat"
+msgstr ""
+
+#: includes/class-tour-meta.php includes/integrations/class-acf.php
+msgid "Details"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Services"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Surcharges (information)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "One per line, e.g. \"Single room: 500,000\"."
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Pickup & add-ons"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Add pickup point"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Place"
+msgstr ""
+
+#: includes/admin/views/departures-box.php includes/class-tour-meta.php
+msgid "Time"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Surcharge / guest"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Add-on services"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Add service"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Service"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Single room"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Price"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Charged"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Per booking (quantity)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Per guest"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Meeting / check-in information"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Fixed amount per guest"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Use global setting"
+msgstr ""
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Not needed"
+msgstr ""
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Collect after booking (optional)"
+msgstr ""
+
+#: includes/admin/class-settings.php includes/class-tour-meta.php
+msgid "Collect after booking (required)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Room booking with this tour"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Off"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Optional – guests may add rooms"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Required – guests must choose rooms"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid ""
+"Use \"Optional\" when accommodation is not in the tour price, or to sell "
+"room upgrades."
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Hotels offered"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Check-in day (days after departure)"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "0 = the departure day."
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Empty = number of nights of the tour."
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Tour details"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Departure schedule"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-settings.php
+#: includes/admin/views/rooms-box.php includes/class-tour-meta.php
+msgid "Remove"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Add images"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "No hotels yet. Add hotels under Tours → Hotels."
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Drag to reorder"
+msgstr ""
+
+#: includes/class-tour-meta.php
+msgid "Save the tour as a draft first, then add departures."
+msgstr ""
+
+#: includes/class-departures.php
+msgid "Invalid date."
+msgstr ""
+
+#: includes/class-departures.php
+msgid "Capacity cannot be lower than the %d seats already booked or held."
+msgstr ""
+
+#: includes/class-departures.php
+msgid "Tour and date are required."
+msgstr ""
+
+#: includes/class-departures.php
+msgid "This departure has bookings. Close or cancel it instead of deleting."
+msgstr ""
+
+#: includes/class-departures.php
+msgid "Choose at least one weekday."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Tour Booking settings"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-settings.php
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Booking rules"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Seat hold while paying (minutes)"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid ""
+"Seats are reserved this long after \"Book now\". Expired holds are released "
+"automatically."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Hold for bank transfer / offline orders (hours)"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "0 = keep seats until staff cancels the order."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Date search window (days)"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid ""
+"Searching a date shows tours departing on that date up to this many days "
+"later."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "\"My booking\" page"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Page containing the [tbk_manage_booking] shortcode."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Tour URL base"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "e.g. \"tours\" → /tours/da-lat-3-days/. Permalinks are refreshed on save."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Hotel booking"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Enable hotels and room booking"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid ""
+"Adds Tours → Hotels. Rooms can be booked on their own or together with a "
+"tour."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Hotel URL base"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "e.g. \"hotels\" → /hotels/sunrise-resort/."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Hotel archive hero image"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Design"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Tour page templates"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid ""
+"Auto = plugin layout, except when Bricks is the active theme (build "
+"templates in Bricks instead)."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Auto"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Always use plugin layout"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Never (theme / builder decides)"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Background"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Text"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Booking button / accent"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Borders"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Corner radius (px)"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Font family"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Leave empty to inherit the theme font."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Load the font from Google Fonts"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Tour archive hero image"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Destinations and tour types can have their own image."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Emails"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Send booking emails"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid ""
+"Confirmation, awaiting payment, request received, cancellation. WooCommerce "
+"order emails are sent as usual."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Staff notification email"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Defaults to the site admin email. Separate several with commas."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "\"From\" name"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Email footer"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Company address, hotline, etc."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Updates & data"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "GitHub repository"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid ""
+"owner/repo – updates are installed from its latest release. For a private "
+"repository add define( 'TBK_GITHUB_TOKEN', '...' ); to wp-config.php."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Delete all booking data when the plugin is deleted"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-settings.php
+#: includes/admin/views/rooms-box.php
+msgid "Choose image"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Version"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Check for updates now"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Shortcodes"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Search bar: destination, date, guests."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Tour grid with filters."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Booking card (empty id = current tour)."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Upcoming departures table."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Private / group tour request form."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Full tour page layout."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Individual tour sections."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Hotel search bar: destination, check-in, check-out, guests."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Hotel grid."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid ""
+"Room booking card, room list, full hotel layout (empty id = current hotel)."
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Customer booking page (status + passenger details)."
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+msgid "Bookings"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+msgid "Departures"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Delete this departure?"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Apply to the selected departures?"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Error"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "No departures yet. Add one or generate a recurring schedule below."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Choose images"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Use images"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+#: includes/admin/views/rates-box.php
+msgid "Open"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+msgid "Save"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/departures-page.php
+msgid "Passenger list"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/departures-box.php
+msgid "tour price"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Delete this room type?"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "No room types yet. Add the first one below."
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+#: includes/admin/views/rooms-box.php
+msgid "Active"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Inactive"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Add room type"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Edit room type"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "rooms"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "closed"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Choose at least one room type."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "weekend"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid ""
+"Tour Booking: WooCommerce is not active. Customers can still book, but "
+"bookings wait for offline payment confirmed by staff."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Tour Booking is active."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Create your first tour"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Price from"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Export CSV"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Search bookings"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid ""
+"Not enough seats or rooms left. Tick \"ignore capacity\" to confirm anyway."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Status updated."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Booking moved to the new departure."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Booking updated."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Passengers saved."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Enter the quoted amount."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Quote saved. Payment link sent to the customer (order #%s)."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Quote saved."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "WooCommerce is required to send payment links."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Payment link sent to the customer (order #%s)."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Enter an amount."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Payment recorded."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Email sent."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Nothing to do."
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Passenger"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+msgid "Type"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Contact"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+msgid "Tour / hotel"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Infants"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/booking-detail.php
+msgid "Order"
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/class-bookings-list-table.php
+msgid "Created"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Cover image"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Used as the hero image of this archive page."
+msgstr ""
+
+#: includes/admin/class-admin.php includes/admin/views/rooms-box.php
+msgid "Room type"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Extra beds"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Booking"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Total / paid"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "All tours & hotels"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Departure from"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php includes/admin/views/rates-box.php
+msgid "To"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Departure to"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Filter"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Clear"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Passenger list (CSV)"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "No bookings found."
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Order #%d"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "requested"
+msgstr ""
+
+#: includes/admin/class-bookings-list-table.php
+msgid "Due"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Sleeps"
+msgstr ""
+
+#: includes/admin/views/rates-box.php includes/admin/views/rooms-box.php
+msgid "Price / night"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Name"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Deluxe Double, sea view"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Number of rooms"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Max adults"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Max children"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Weekend price / night"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "same as above"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Extra beds allowed / room"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Extra bed / night"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Beds"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "1 king bed"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Size (m²)"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "View"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Sea view"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Room amenities (one per line)"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Description"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Photo"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid "Save room type"
+msgstr ""
+
+#: includes/admin/views/rooms-box.php
+msgid ""
+"Weekend price applies to Friday and Saturday nights. Override any date "
+"(holidays, closures, fewer rooms on sale) in the box below."
+msgstr ""
+
+#: includes/admin/views/departures-page.php
+msgid "Show"
+msgstr ""
+
+#: includes/admin/views/departures-page.php
+msgid "Held / unpaid"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+#: includes/admin/views/departures-page.php
+msgid "Left"
+msgstr ""
+
+#: includes/admin/views/departures-page.php
+msgid "Load"
+msgstr ""
+
+#: includes/admin/views/departures-page.php
+msgid "No departures in this period."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "All bookings"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid ""
+"Payment was received after the seat hold expired and the departure is full. "
+"Confirm anyway (ignore capacity), move the guest to another departure, or "
+"cancel and refund the order."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Trip"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "all bookings on this departure"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "%1$d of %2$d seats left"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "%d seat"
+msgid_plural "%d seats"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Customer notes"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Price at time of booking"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Passengers"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Save passengers"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Customer link"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Activity"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Ignore capacity"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Update status"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Customers are emailed when a booking becomes Confirmed or Cancelled."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Assign a departure"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Change date"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "%1$s – %2$d left"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Email the customer"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Move booking"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "No upcoming departures for this tour."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Add one"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Send a quote"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Quoted total"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid ""
+"Creates a WooCommerce order and emails the customer a payment link. The "
+"booking is confirmed automatically when it is paid."
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Save & send quote"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Payments"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Request payment of"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Email payment link"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Record an offline payment"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Confirm the booking"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Record payment"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Add internal note"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Resend email"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Booking confirmed"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Date changed"
+msgstr ""
+
+#: includes/admin/views/booking-detail.php
+msgid "Send"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Previous"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Next"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Rooms left / price per night for the next 14 nights."
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Change prices or availability for a date range"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Only these nights (none = every night)"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "unchanged"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Rooms on sale"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Sales"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Closed (stop sell)"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Reset to default prices"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Export arrivals (CSV, next 30 days)"
+msgstr ""
+
+#: includes/admin/views/rates-box.php
+msgid "Bookings for this hotel"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Upcoming"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Past"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "All"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Bulk actions"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Open for booking"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Delete (no bookings only)"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Booked"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Held"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Adult / child / infant price"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid ""
+"Empty price = use the tour price. Capacity cannot go below seats already "
+"booked or held."
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Add a single departure"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Label"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "e.g. New Year"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Add departure"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Generate a recurring schedule"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Every"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid "Generate"
+msgstr ""
+
+#: includes/admin/views/departures-box.php
+msgid ""
+"Existing dates are skipped. Afterwards, edit holidays or special prices "
+"directly in the table."
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Price from (formatted)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Price from (number)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Compare-at price"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Duration (days, number)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Next departure date"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Seats left on next departure"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Tagline (ACF)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Badge (ACF)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Gallery (images)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Key facts (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Highlights (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Itinerary (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Included / not included (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Pickup points (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Cancellation policy (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "FAQ (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Departures table (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Booking form (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: stars (★★★)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: stars (number)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: address"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: check-in time"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: check-out time"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: room list (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Hotel: booking form (HTML)"
+msgstr ""
+
+#: includes/integrations/class-bricks.php
+msgid "Tour Booking"
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Tagline"
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Short line shown under the tour title."
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Badge"
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "e.g. \"Best seller\" – available as a Bricks dynamic tag."
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Video"
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "One per line. Leave empty to use the built-in field."
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Good to know"
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Gallery (ACF)"
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Leave empty to use the built-in gallery."
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Itinerary (ACF)"
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Leave empty to use the built-in itinerary."
+msgstr ""
+
+#: includes/integrations/class-acf.php
+msgid "Tour – editorial content (ACF)"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Tour booking"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Please book tours from the tour page."
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Cart is not available."
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Could not add the booking to the cart."
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid ""
+"Sorry, the seats or rooms for \"%s\" are no longer available and the booking"
+" was removed from your cart."
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Seats held until"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Booking total"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Pay now (deposit)"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Balance due later"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid ""
+"Tour booking: seat hold expired before checkout. Seats will be re-checked "
+"when payment arrives."
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid ""
+"Tour booking %s: payment received but the departure is now full. Please "
+"contact the customer."
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Booking %s"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Tour bookings"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Amount must be greater than zero."
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Balance payment"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Payment request #%1$s created: %2$s"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Tour section"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Key facts"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Departures table"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Private tour request form"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Full tour layout"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Hotel: room list"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Hotel: booking form"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Hotel: full layout"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Section"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "Tour ID (empty = current tour)"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-section.php
+msgid "No content for this tour section yet."
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Tour search & grid"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Display"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Tour grid with filters"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Search bar"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Hotel grid"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Hotel search bar"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Tours per page"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Columns (desktop)"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Show filters"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Destination slug (optional)"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-tour-listing.php
+msgid "Results page URL (empty = tour archive)"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid "Tour booking form"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid "Sticky on desktop"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid "Bottom bar on phones"
+msgstr ""
+
+#: includes/integrations/bricks-elements/element-booking-form.php
+msgid ""
+"Preview a tour (Settings → Template → Populate content) to see the booking "
+"form."
+msgstr ""
